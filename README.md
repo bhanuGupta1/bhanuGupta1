@@ -1,17 +1,22 @@
 <div align="center">
 
-<!-- Animated Wave Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Bhanu%20Gupta&fontSize=80&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20AI%20Enthusiast%20%7C%20QA%20Engineer&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Bhanu%20Gupta&fontSize=75&fontColor=fff&animation=twinkling&fontAlignY=38&desc=AI%20Security%20Engineer%20%7C%20AI%20Testing%20%7C%20ML%20Engineer&descAlignY=58&descSize=20" width="100%"/>
 
-<!-- Typing Animation -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=600&lines=Hey%2C+I'm+Bhanu+Gupta!;Full+Stack+Developer+%7C+React+%2B+Node;AI+%26+Security+Researcher;QA+Automation+Engineer;Building+cool+stuff)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&random=false&width=750&lines=AI+Security+%26+Adversarial+ML+Engineer;OWASP+LLM+Top+10+%7C+MITRE+ATLAS+Practitioner;AI+Test+Automation+%7C+Playwright+%2B+Cypress;FastAPI+%2B+PyTorch+%2B+AWS+Bedrock;Building+Production+AI+Systems+from+Scratch)](https://git.io/typing-svg)
 
-<!-- Badges -->
 <p>
-  <img src="https://komarev.com/ghpvc/?username=bhanuGupta1&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-  <a href="https://github.com/bhanuGupta1?tab=followers">
-    <img src="https://img.shields.io/github/followers/bhanuGupta1?label=Followers&style=social" alt="GitHub followers">
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=bhanuGupta1&label=Profile%20views&color=00d9ff&style=flat-square" />
+  <a href="https://github.com/bhanuGupta1?tab=followers"><img src="https://img.shields.io/github/followers/bhanuGupta1?label=Followers&style=social" /></a>
+  <img src="https://img.shields.io/badge/Top%20Student%20Award-Otago%20Polytechnic-gold?style=flat-square&logo=graduation-cap" />
+  <img src="https://img.shields.io/badge/A%2B-11%20of%2014%20papers-brightgreen?style=flat-square" />
+</p>
+
+<p>
+  <a href="https://linkedin.com/in/bhanubengupta"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:bhanugupta2001@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://github.com/bhanuGupta1"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="https://medium.com/@bhanugupta1"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white"/></a>
+  <a href="https://profile.hackthebox.com/profile/019d15b5-69d8-7364-9318-8331d7e0f07e"><img src="https://img.shields.io/badge/HackTheBox-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black"/></a>
 </p>
 
 </div>
@@ -21,41 +26,58 @@
 ## About Me
 
 ```yaml
-name: Bhanu Gupta
-location: New Zealand
-education: Bachelor of IT - Otago Polytechnic NZ
-current_focus:
-  - Building AI-powered security tools
-  - Full-stack web development (React + Node.js + Firebase)
-  - QA Automation (Cypress, Postman)
-  - Machine Learning & Python scripting
-fun_fact: "979+ contributions in a single year"
+name:       Bhanu Gupta
+role:       AI Security & Quality Engineer
+location:   Auckland, New Zealand
+education:  Bachelor of IT — Otago Polytechnic Auckland (2024–2026)
+current:    Full-Stack Developer Intern @ AI Detectors Limited (May 2026–Present)
+
+specialisations:
+  - AI Security (OWASP LLM Top 10, MITRE ATLAS, Adversarial ML)
+  - AI Test Automation (Playwright, Cypress, CI/CD)
+  - ML Engineering (PyTorch, XGBoost, LSTM, SHAP)
+  - Production AI Systems (FastAPI, AWS Bedrock, Docker)
+
+highlights:
+  - Prompt Injection Defense Framework: 55 patterns, OWASP LLM01, live on Render
+  - Adversarial ML: FGSM/PGD from scratch in PyTorch, MITRE ATLAS mapped
+  - AT Delay Prophet: R² 0.866 on live GTFS-RT data, Streamlit + SHAP dashboard
+  - 87 Playwright tests across Chromium/Firefox/WebKit in 1.2 minutes
+  - Top Student Special Award | A+ in 11 of 14 papers
 ```
 
 ---
 
-## Tech Stack
+## AI Security Stack
 
 <div align="center">
 
-### Languages
+### Threat Frameworks & Red Teaming
+![OWASP](https://img.shields.io/badge/OWASP%20LLM%20Top%2010-000000?style=for-the-badge&logo=owasp&logoColor=white)
+![MITRE ATLAS](https://img.shields.io/badge/MITRE%20ATLAS-FF0000?style=for-the-badge&logoColor=white)
+![Adversarial ML](https://img.shields.io/badge/Adversarial%20ML%20FGSM%2FPGD-8B0000?style=for-the-badge&logo=pytorch&logoColor=white)
+![Prompt Injection](https://img.shields.io/badge/Prompt%20Injection%20Defense-6A0DAD?style=for-the-badge&logoColor=white)
+![HackTheBox](https://img.shields.io/badge/HackTheBox-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)
+![OWASP ZAP](https://img.shields.io/badge/OWASP%20ZAP-00549E?style=for-the-badge&logo=owasp&logoColor=white)
+
+### AI & ML Engineering
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![OpenAI](https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge&logo=openai&logoColor=white)
+![AWS Bedrock](https://img.shields.io/badge/AWS%20Bedrock-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Claude API](https://img.shields.io/badge/Anthropic%20Claude-CC785C?style=for-the-badge&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-FF6600?style=for-the-badge&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
-### Frameworks & Libraries
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
-![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white)
-
-### Testing & QA
+### Test Automation & QA
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 ![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-323330?style=for-the-badge&logo=Jest&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 
 ### Tools & Platforms
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
