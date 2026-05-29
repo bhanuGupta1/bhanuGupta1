@@ -66,8 +66,62 @@ fun_fact: "979+ contributions in a single year"
 
 </div>
 
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Featured Projects
+
+<div align="center">
+
+| Project | Description | Tech Stack |
+|--------|-------------|------------|
+| [wholesaler-app](https://github.com/bhanuGupta1/wholesaler-app) | Inventory & Order Management System | React, Firebase, JS |
+| [ai-security-portfolio-bhanu](https://github.com/bhanuGupta1/ai-security-portfolio-bhanu) | AI-powered security research portfolio | Python |
+| [qa-portfolio-bhanu](https://github.com/bhanuGupta1/qa-portfolio-bhanu) | Full QA portfolio - manual, API & E2E automation | Cypress, Postman, HTML |
+| [zumo-os-project](https://github.com/bhanuGupta1/zumo-os-project) | Ballistic Behavior Robot Control System | C++, Zumo32U4 |
+| [paper-submission-system](https://github.com/bhanuGupta1/paper-submission-system) | Academic paper submission platform | EJS, Node.js |
+| [at-delay-prophet](https://github.com/bhanuGupta1/at-delay-prophet) | Predictive delay analysis tool | Python |
+
+</div>
+
+---
+
+## GitHub Stats
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=bhanuGupta1&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhanuGupta1&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bhanuGupta1&theme=tokyonight&hide_border=true" width="60%"/>
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=bhanuGupta1&theme=tokyo-night&hide_border=true&area=true" width="95%"/>
+</div>
+
+---
+
+## GitHub Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=bhanuGupta1&theme=tokyonight&no-frame=true&row=1&column=7" width="95%"/>
+</div>
+
+---
+
+## Connect With Me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bhanugupta)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhanuGupta1)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bhanugupta@email.com)
+
+</div>
+
+---
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
+</div>
