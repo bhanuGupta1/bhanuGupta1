@@ -79,12 +79,11 @@ highlights:
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 
-### Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
+### Cloud & Dev
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 
 </div>
 
@@ -92,6 +91,62 @@ highlights:
 
 ## Featured Projects
 
+### AI Security Projects
+
+<table>
+<tr>
+<td width="50%">
+
+**[Prompt Injection Defense Framework](https://github.com/bhanuGupta1/ai-security-portfolio-bhanu)**
+
+> OWASP LLM01 | FastAPI | Python | CI/CD
+
+- 55 attack patterns across 7 categories with compound risk scoring (0–100)
+- Shipped as FastAPI middleware, CLI tool, interactive browser demo, and reusable Python library
+- 78 tests across Python 3.10/3.11/3.12 via GitHub Actions matrix CI
+- Zero external deps on core detection engine
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Render-46E3B7?style=flat-square)](https://ai-security-portfolio-bhanu.onrender.com)
+[![Repo](https://img.shields.io/badge/Repo-GitHub-181717?style=flat-square&logo=github)](https://github.com/bhanuGupta1/ai-security-portfolio-bhanu)
+
+</td>
+<td width="50%">
+
+**[Adversarial Attacks on Transport AI](https://github.com/bhanuGupta1/ai-security-portfolio-bhanu)**
+
+> MITRE ATLAS | PyTorch | Gradio | Hugging Face
+
+- FGSM + PGD from scratch in pure PyTorch — STOP signs → SPEED LIMIT (ε ≤ 0.03)
+- 5 MITRE ATLAS technique mappings (AML.T0043, T0015, T0000, T0024)
+- Interactive Gradio dashboard: epsilon slider, before/after, live audit log
+- 52 CPU-only tests, no downloads, clean CI
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/spaces/BhanuGupta/adversarial-transport-attack)
+[![Repo](https://img.shields.io/badge/Repo-GitHub-181717?style=flat-square&logo=github)](https://github.com/bhanuGupta1/ai-security-portfolio-bhanu)
+
+</td>
+</tr>
+</table>
+
+### ML Engineering & AI Applications
+
+<table>
+<tr>
+<td width="50%">
+
+**[AT Delay Prophet — Auckland Transport ML](https://github.com/bhanuGupta1/at-delay-prophet)**
+
+> XGBoost | LSTM | SHAP | Streamlit | GTFS-RT
+
+- R² 0.866 on held-out test set — live GTFS-RT feed at 961 bus trips/poll
+- XGBoost + LSTM sequence model with SHAP explainability waterfall charts
+- Open-Meteo weather integration, rolling delay features, real production data
+- Addresses gaps named in May 2025 Auditor-General AT report
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/spaces/BhanuGupta/at-delay-prophet)
+[![Repo](https://img.shields.io/badge/Repo-GitHub-181717?style=flat-square&logo=github)](https://github.com/bhanuGupta1/at-delay-prophet)
+
+</td>
 <div align="center">
 
 | Project | Description | Tech Stack |
