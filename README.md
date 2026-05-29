@@ -240,11 +240,11 @@ highlights:
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bhanuGupta1&theme=tokyonight&hide_border=true" width="60%"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bhanuGupta1&theme=tokyonight&hide_border=true&ring=00d9ff&fire=ff6b35&currStreakLabel=00d9ff" width="55%"/>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=bhanuGupta1&theme=tokyo-night&hide_border=true&area=true" width="95%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=bhanuGupta1&theme=tokyo-night&hide_border=true&area=true&color=00d9ff&line=00d9ff&point=ff6b35" width="95%"/>
 </div>
 
 ---
@@ -252,23 +252,27 @@ highlights:
 ## GitHub Trophies
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=bhanuGupta1&theme=tokyonight&no-frame=true&row=1&column=7" width="95%"/>
-</div>
-
----
-
-## Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bhanugupta)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhanuGupta1)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bhanugupta@email.com)
-
+  <img src="https://github-profile-trophy.vercel.app/?username=bhanuGupta1&theme=tokyonight&no-frame=true&row=1&column=7&margin-w=5" width="95%"/>
 </div>
 
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
+
+### Open to roles in: AI Security Engineering · AI/ML Testing · Red Teaming LLMs · AI Quality Assurance
+
+<img src="https://img.shields.io/badge/Available%20for-AI%20Security%20%26%20Testing%20Roles-00d9ff?style=for-the-badge&logoColor=white" />
+
+<br/><br/>
+
+<a href="https://linkedin.com/in/bhanubengupta"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:bhanugupta2001@gmail.com"><img src="https://img.shields.io/badge/Email-bhanugupta2001%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://medium.com/@bhanugupta1"><img src="https://img.shields.io/badge/Medium-Read%20My%20Articles-12100E?style=for-the-badge&logo=medium&logoColor=white"/></a>
+
+</div>
+
+---
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%"/>
 </div>
