@@ -147,16 +147,86 @@ highlights:
 [![Repo](https://img.shields.io/badge/Repo-GitHub-181717?style=flat-square&logo=github)](https://github.com/bhanuGupta1/at-delay-prophet)
 
 </td>
+<td width="50%">
+
+**[GenAI Paper Review System](https://github.com/bhanuGupta1/paper-submission-system)**
+
+> Claude API | Node.js | MCP | TF-IDF | MVC
+
+- Provider-agnostic LLM interface (swap model via environment variable)
+- Claude API for reviewer draft generation and abstract polishing
+- TF-IDF semantic reviewer matching, plagiarism scoring, AI-text screening (human-in-the-loop)
+- Five user roles: Author, Reviewer, Editor, Admin, Public Reader
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Render-46E3B7?style=flat-square)](https://paper-submission-system.onrender.com)
+[![Repo](https://img.shields.io/badge/Repo-GitHub-181717?style=flat-square&logo=github)](https://github.com/bhanuGupta1/paper-submission-system)
+
+</td>
+</tr>
+</table>
+
+### QA Engineering & Full-Stack
+
+<table>
+<tr>
+<td width="50%">
+
+**[QA Portfolio — AI-Era Test Automation](https://github.com/bhanuGupta1/qa-portfolio-bhanu)**
+
+> Playwright | Cypress | Postman | GitHub Actions | TypeScript
+
+- 87 Playwright tests (TypeScript, POM) across Chromium/Firefox/WebKit — 1.2 min parallel
+- 24 Cypress E2E tests (JavaScript, POM) + Newman CI/CD integration
+- 18 Postman requests, 47 assertions — CRUD, auth chains, schema validation
+- Manual testing on live SEEK NZ: 14 test cases, 6 documented defects with severity + evidence
+
+[![Repo](https://img.shields.io/badge/Repo-GitHub-181717?style=flat-square&logo=github)](https://github.com/bhanuGupta1/qa-portfolio-bhanu)
+
+</td>
+<td width="50%">
+
+**[Wholesaler Inventory & Order System](https://github.com/bhanuGupta1/wholesaler-app)**
+
+> React 18 | Firebase | Tailwind | Recharts | Vitest
+
+- Role-based auth (Admin, Manager, Business, User), real-time inventory CRUD, order workflows
+- QR code scanning, invoice generation, dual-theme UI, Recharts analytics
+- Vitest test coverage + selected to present at AIC Careers Expo
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)](https://wholesaler-app-841b7.web.app)
+[![Repo](https://img.shields.io/badge/Repo-GitHub-181717?style=flat-square&logo=github)](https://github.com/bhanuGupta1/wholesaler-app)
+
+</td>
+</tr>
+</table>
+
+---
+
+## Experience & Externships
+
 <div align="center">
 
-| Project | Description | Tech Stack |
-|--------|-------------|------------|
-| [wholesaler-app](https://github.com/bhanuGupta1/wholesaler-app) | Inventory & Order Management System | React, Firebase, JS |
-| [ai-security-portfolio-bhanu](https://github.com/bhanuGupta1/ai-security-portfolio-bhanu) | AI-powered security research portfolio | Python |
-| [qa-portfolio-bhanu](https://github.com/bhanuGupta1/qa-portfolio-bhanu) | Full QA portfolio - manual, API & E2E automation | Cypress, Postman, HTML |
-| [zumo-os-project](https://github.com/bhanuGupta1/zumo-os-project) | Ballistic Behavior Robot Control System | C++, Zumo32U4 |
-| [paper-submission-system](https://github.com/bhanuGupta1/paper-submission-system) | Academic paper submission platform | EJS, Node.js |
-| [at-delay-prophet](https://github.com/bhanuGupta1/at-delay-prophet) | Predictive delay analysis tool | Python |
+| Role | Organisation | Period | Focus |
+|------|-------------|--------|-------|
+| Full-Stack Developer Intern | **AI Detectors Limited** | May 2026 – Present | FastAPI AI detection services, AWS Bedrock, React/Next.js dashboards, Docker deployment |
+| IoT Cyber Defense Externship | **Hydroficient Systems Ltd** | Mar – May 2026 | Threat modelling on IoT architectures, Python sensor telemetry analysis, attack surface mapping |
+
+</div>
+
+---
+
+## Certifications & Credentials
+
+<div align="center">
+
+[![Anthropic MCP](https://img.shields.io/badge/Anthropic-Intro%20to%20MCP-CC785C?style=for-the-badge&logoColor=white)](https://verify.skilljar.com/c/cn2w779hhksy)
+[![Anthropic Claude API](https://img.shields.io/badge/Anthropic-Building%20with%20Claude%20API-CC785C?style=for-the-badge&logoColor=white)](https://verify.skilljar.com/c/6yc3eeyjc2d2)
+[![AWS GenAI](https://img.shields.io/badge/AWS-Generative%20AI%20Foundations-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://credly.com/badges/ae67df1c-57d7-4763-984a-55f188060e03)
+[![AWS Cloud](https://img.shields.io/badge/AWS-Cloud%20Foundations-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://credly.com/badges/82c5c626-8d5c-4e2d-88e2-caaf5cf2f55a)
+[![Postman](https://img.shields.io/badge/Postman-API%20Student%20Expert-FF6C37?style=for-the-badge&logo=postman&logoColor=white)](https://badges.parchment.com/public/assertions/TG0zfonFSV6wMAsO4CxRWQ)
+[![HackTheBox](https://img.shields.io/badge/HackTheBox-Practitioner-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](https://profile.hackthebox.com/profile/019d15b5-69d8-7364-9318-8331d7e0f07e)
+
+**In Progress:** (ISC)² Certified in Cybersecurity · CompTIA Security+
 
 </div>
 
@@ -165,8 +235,8 @@ highlights:
 ## GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bhanuGupta1&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhanuGupta1&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=bhanuGupta1&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&title_color=00d9ff&icon_color=00d9ff" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhanuGupta1&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&title_color=00d9ff" height="170" />
 </div>
 
 <div align="center">
