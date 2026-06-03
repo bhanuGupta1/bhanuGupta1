@@ -26,68 +26,60 @@
 ## About Me
 
 ```yaml
-name:       Bhanu Gupta
-role:       AI Engineer Intern & AI Security Researcher
-location:   Auckland, New Zealand
-education:  Bachelor of IT — Otago Polytechnic Auckland (2024–2026)
-current:    AI Engineer Intern @ AI Detectors Limited (Jun 2026–Present)
+name: Bhanu Gupta
+role: AI Engineer Intern & AI Security Researcher
+location: Auckland, New Zealand
+education: Bachelor of IT — Otago Polytechnic Auckland (2024–2026)
+current: AI Engineer Intern @ AI Detectors Limited (Jun 2026–Present)
 
 specialisations:
-  - AI Security (OWASP LLM Top 10, MITRE ATLAS, Adversarial ML)
-  - AI Model Testing & Evaluation (Playwright, Cypress, CI/CD)
-  - ML Engineering (PyTorch, XGBoost, LSTM, SHAP)
-  - Production AI Systems (FastAPI, AWS Bedrock, Docker)
+- AI Security (OWASP LLM Top 10, MITRE ATLAS, Adversarial ML)
+- AI Model Testing & Evaluation (Playwright, Cypress, CI/CD)
+- ML Engineering (PyTorch, XGBoost, LSTM, SHAP)
+- Production AI Systems (FastAPI, AWS Bedrock, Docker)
 
 highlights:
-  - Prompt Injection Defense Framework: 55 patterns, OWASP LLM01, live on Render
-  - Adversarial ML: FGSM/PGD from scratch in PyTorch, MITRE ATLAS mapped
-  - AT Delay Prophet: R² 0.866 on live GTFS-RT data, Streamlit + SHAP dashboard
-  - 87 Playwright tests across Chromium/Firefox/WebKit in 1.2 minutes
-  - Top Student Special Award | A+ in 11 of 14 papers
+- ProofHire Shield: B2B SaaS CV security platform — 385 tests, Stripe billing, live on Cloudflare Pages
+- Prompt Injection Defense Framework: 55 patterns, OWASP LLM01, live on Render
+- Adversarial ML: FGSM/PGD from scratch in PyTorch, MITRE ATLAS mapped
+- AT Delay Prophet: R² 0.866 on live GTFS-RT data, Streamlit + SHAP dashboard
+- 87 Playwright tests across Chromium/Firefox/WebKit in 1.2 minutes
+- Top Student Special Award | A+ in 11 of 14 papers
 ```
 
 ---
 
 ## AI Security Stack
 
-<div align="center">
+<details>
+  <summary><b>Threat Frameworks & Red Teaming</b></summary>
 
-### Threat Frameworks & Red Teaming
-![OWASP](https://img.shields.io/badge/OWASP%20LLM%20Top%2010-000000?style=for-the-badge&logo=owasp&logoColor=white)
-![MITRE ATLAS](https://img.shields.io/badge/MITRE%20ATLAS-FF0000?style=for-the-badge&logoColor=white)
-![Adversarial ML](https://img.shields.io/badge/Adversarial%20ML%20FGSM%2FPGD-8B0000?style=for-the-badge&logo=pytorch&logoColor=white)
-![Prompt Injection](https://img.shields.io/badge/Prompt%20Injection%20Defense-6A0DAD?style=for-the-badge&logoColor=white)
-![HackTheBox](https://img.shields.io/badge/HackTheBox-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)
-![OWASP ZAP](https://img.shields.io/badge/OWASP%20ZAP-00549E?style=for-the-badge&logo=owasp&logoColor=white)
+  ![OWASP LLM Top 10](https://img.shields.io/badge/OWASP_LLM_Top_10-000?style=flat-square&logo=owasp&logoColor=white)
+  ![MITRE ATLAS](https://img.shields.io/badge/MITRE_ATLAS-red?style=flat-square)
+  ![Adversarial ML](https://img.shields.io/badge/Adversarial_ML-PyTorch-ee4c2c?style=flat-square&logo=pytorch&logoColor=white)
+  ![Prompt Injection](https://img.shields.io/badge/Prompt_Injection_Defense-55_Patterns-blueviolet?style=flat-square)
+  ![STRIDE](https://img.shields.io/badge/Threat_Modelling-STRIDE_%7C_CIA_Triad-blue?style=flat-square)
+  ![HackTheBox](https://img.shields.io/badge/HackTheBox-Practitioner-9FEF00?style=flat-square&logo=hackthebox&logoColor=black)
 
-### AI & ML Engineering
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![OpenAI](https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge&logo=openai&logoColor=white)
-![AWS Bedrock](https://img.shields.io/badge/AWS%20Bedrock-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Claude API](https://img.shields.io/badge/Anthropic%20Claude-CC785C?style=for-the-badge&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-FF6600?style=for-the-badge&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+  </details>
 
-### Test Automation & QA
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
-![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+  <details>
+    <summary><b>AI & ML Engineering</b></summary>
 
-### Cloud & Dev
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+    ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+    ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+    ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+    ![XGBoost](https://img.shields.io/badge/XGBoost-orange?style=flat-square)
+    ![SHAP](https://img.shields.io/badge/SHAP-Explainability-yellow?style=flat-square)
+    ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+    ![Gradio](https://img.shields.io/badge/Gradio-HuggingFace-orange?style=flat-square)
+    ![Claude API](https://img.shields.io/badge/Claude_API-Anthropic-blueviolet?style=flat-square)
+    ![AWS Bedrock](https://img.shields.io/badge/AWS_Bedrock-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 
-</div>
+    </details>
 
----
+    <details>
+    <summary><b>Test Automation & QA</b></summary>
 
 ## Featured Projects
 
