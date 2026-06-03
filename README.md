@@ -146,81 +146,71 @@ highlights:
 
     > **Python · PyTorch · MITRE ATLAS · Gradio**
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Render-46E3B7?style=flat-square)](https://paper-submission-system.onrender.com)
-[![Repo](https://img.shields.io/badge/Repo-GitHub-181717?style=flat-square&logo=github)](https://github.com/bhanuGupta1/paper-submission-system)
+    Demonstrates FGSM and PGD adversarial attacks on a 43-class traffic sign classifier. Imperceptible pixel perturbations (ε ≤ 0.03) cause reliable misclassification — **STOP signs classified as SPEED LIMIT**. Maps to MITRE ATLAS AML.T0043 (Craft Adversarial Data).
 
-</td>
-</tr>
-</table>
+    - **FGSM and PGD from scratch in pure PyTorch** — no wrapper libraries; AttackResult dataclass captures prediction, confidence drop, perturbation norm, and success flag
+    - **Interactive Gradio dashboard** on Hugging Face Spaces: epsilon slider, before/after comparison, live audit log, FGSM vs PGD sweep chart
+    - **5 MITRE ATLAS technique mappings** (AML.T0043, AML.T0015, AML.T0000, AML.T0024); 52 CPU-only tests, no downloads, clean CI
 
-### QA Engineering & Full-Stack
+    [![Live Demo](https://img.shields.io/badge/Live_Demo-HuggingFace_Spaces-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/spaces/BhanuGupta/adversarial-transport-attack)
+    [![GitHub](https://img.shields.io/badge/Repo-ai--security--portfolio--bhanu_(PR--02)-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhanuGupta1/ai-security-portfolio-bhanu)
 
-<table>
-<tr>
-<td width="50%">
+    ---
 
-**[QA Portfolio — AI-Era Test Automation](https://github.com/bhanuGupta1/qa-portfolio-bhanu)**
+    ### ML Engineering & AI Applications
 
-> Playwright | Cypress | Postman | GitHub Actions | TypeScript
+    ---
 
-- 87 Playwright tests (TypeScript, POM) across Chromium/Firefox/WebKit — 1.2 min parallel
-- 24 Cypress E2E tests (JavaScript, POM) + Newman CI/CD integration
-- 18 Postman requests, 47 assertions — CRUD, auth chains, schema validation
-- Manual testing on live SEEK NZ: 14 test cases, 6 documented defects with severity + evidence
+    #### AT Delay Prophet — Auckland Transport ML
 
-[![Repo](https://img.shields.io/badge/Repo-GitHub-181717?style=flat-square&logo=github)](https://github.com/bhanuGupta1/qa-portfolio-bhanu)
+    > **Python · XGBoost · LSTM · SHAP · Streamlit · GTFS-RT**
 
-</td>
-<td width="50%">
+    End-to-end machine learning pipeline predicting Auckland bus delays from live GTFS-RT feed data. Built to directly address issues the Auditor-General flagged in May 2025 about AT's manual disruption management.
 
-**[Wholesaler Inventory & Order System](https://github.com/bhanuGupta1/wholesaler-app)**
+    - **Live ingestion** of AT's GTFS-RT API at 961 bus trips per poll, with rolling delay features, Open-Meteo weather data, and time-of-day signals
+    - **XGBoost regression** (R² 0.866 on held-out test set, SHAP explainability) and **LSTM sequence model** (PyTorch) trained on real Auckland route history
+    - **Streamlit dashboard** with live delay map and SHAP waterfall charts — real production data, not simulated
 
-> React 18 | Firebase | Tailwind | Recharts | Vitest
+    [![Live Demo](https://img.shields.io/badge/Live_Demo-HuggingFace_Spaces-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/spaces/BhanuGupta/at-delay-prophet)
+    [![GitHub](https://img.shields.io/badge/Repo-at--delay--prophet-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhanuGupta1/at-delay-prophet)
 
-- Role-based auth (Admin, Manager, Business, User), real-time inventory CRUD, order workflows
-- QR code scanning, invoice generation, dual-theme UI, Recharts analytics
-- Vitest test coverage + selected to present at AIC Careers Expo
+    ---
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)](https://wholesaler-app-841b7.web.app)
-[![Repo](https://img.shields.io/badge/Repo-GitHub-181717?style=flat-square&logo=github)](https://github.com/bhanuGupta1/wholesaler-app)
+    #### GenAI Paper Review System
 
-</td>
-</tr>
-</table>
+    > **Node.js · Express · Claude API · MCP · TF-IDF · MVC**
 
----
+    Redesigned academic submission platform into a GenAI-assisted decision support system across **five roles** (author, reviewer, editor, admin, public reader). Built on a provider-agnostic LLM interface so the model can be swapped via environment variable.
 
-## Experience & Externships
+    - **Provider-agnostic LLM interface** (swap model via env var); Claude API integration for reviewer draft generation and abstract polishing
+    - **TF-IDF semantic reviewer matching** (replacing random assignment), plagiarism similarity scoring, and AI-text screening — all advisory signals with human-in-the-loop oversight
+    - MVC scaffold, role-aware routing, bcrypt auth, multer file uploads, ExcelJS export across five user roles
 
-<div align="center">
+    [![Live Demo](https://img.shields.io/badge/Live_Demo-paper--submission--system.onrender.com-00D9FF?style=for-the-badge&logo=render&logoColor=white)](https://paper-submission-system.onrender.com)
+    [![GitHub](https://img.shields.io/badge/Repo-paper--submission--system-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhanuGupta1/paper-submission-system)
 
-| Role | Organisation | Period | Responsibilities |
-|------|-------------|--------|-----------------|
-| **AI Engineer Intern** | **AI Detectors Limited** | Jun 2026 – Present | AI model testing & evaluation · dataset preparation & annotation · automation workflows QA · prompt engineering · research assistance · documentation writing · backend & frontend support · user testing & feedback · product improvement |
-| IoT Cyber Defense Externship *(in progress)* | **Hydroficient Systems Ltd** | Mar 2026 – Present | Threat modelling on real IoT architectures · Python sensor telemetry analysis (HYDROLOGIC JSON data, Pandas) · attack surface mapping across sensors, gateways & cloud endpoints |
+    ---
 
-</div>
+    ### QA Engineering & Full-Stack
 
----
+    ---
 
-## Certifications & Credentials
+    #### QA Portfolio — AI-Era Test Automation
 
-<div align="center">
+    > **Playwright · Cypress · Postman · GitHub Actions · TypeScript**
 
-[![Anthropic MCP](https://img.shields.io/badge/Anthropic-Intro%20to%20MCP-CC785C?style=for-the-badge&logoColor=white)](https://verify.skilljar.com/c/cn2w779hhksy)
-[![Anthropic Claude API](https://img.shields.io/badge/Anthropic-Building%20with%20Claude%20API-CC785C?style=for-the-badge&logoColor=white)](https://verify.skilljar.com/c/6yc3eeyjc2d2)
-[![AWS GenAI](https://img.shields.io/badge/AWS-Generative%20AI%20Foundations-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://credly.com/badges/ae67df1c-57d7-4763-984a-55f188060e03)
-[![AWS Cloud](https://img.shields.io/badge/AWS-Cloud%20Foundations-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://credly.com/badges/82c5c626-8d5c-4e2d-88e2-caaf5cf2f55a)
-[![Postman](https://img.shields.io/badge/Postman-API%20Student%20Expert-FF6C37?style=for-the-badge&logo=postman&logoColor=white)](https://badges.parchment.com/public/assertions/TG0zfonFSV6wMAsO4CxRWQ)
-[![HackTheBox](https://img.shields.io/badge/HackTheBox-Practitioner-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](https://profile.hackthebox.com/profile/019d15b5-69d8-7364-9318-8331d7e0f07e)
+    Comprehensive QA portfolio showcasing manual testing, API testing, and E2E automation — built to demonstrate production-level test engineering skills.
 
-**In Progress:** (ISC)² Certified in Cybersecurity · CompTIA Security+
+    - **87 Playwright tests** (TypeScript, POM) across Chromium/Firefox/WebKit — 1.2 min via parallel execution; GitHub Actions CI on every commit
+    - **24 Cypress E2E tests** (JavaScript, POM) + Newman CI/CD integration
+    - **18 Postman requests, 47 assertions** — CRUD, auth chains, schema validation
+    - **Manual testing on live SEEK NZ**: 14 test cases, 6 documented defects with severity, repro steps, and screenshot evidence
 
-</div>
+    [![GitHub](https://img.shields.io/badge/Repo-qa--portfolio--bhanu-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhanuGupta1/qa-portfolio-bhanu)
 
----
+    ---
 
-## GitHub Stats
+    #### Wholesaler Inventory & Order System
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=bhanuGupta1&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&title_color=00d9ff&icon_color=00d9ff" height="170" />
