@@ -212,45 +212,65 @@ highlights:
 
     #### Wholesaler Inventory & Order System
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bhanuGupta1&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&title_color=00d9ff&icon_color=00d9ff" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhanuGupta1&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&title_color=00d9ff" height="170" />
-</div>
+    > **React 18 · Firebase · Tailwind · Recharts · Vitest**
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bhanuGupta1&theme=tokyonight&hide_border=true&ring=00d9ff&fire=ff6b35&currStreakLabel=00d9ff" width="55%"/>
-</div>
+    Full-stack wholesale management platform with role-based access, real-time inventory, and analytics.
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=bhanuGupta1&theme=tokyo-night&hide_border=true&area=true&color=00d9ff&line=00d9ff&point=ff6b35" width="95%"/>
-</div>
+    - **Role-based auth** (Admin, Manager, Business, User), real-time inventory CRUD, order workflows, and invoice generation
+    - **QR code scanning**, Recharts analytics dashboard, dual-theme UI, and Vitest test coverage
+    - **Selected to present** at the AIC Careers Expo
 
----
+    [![Live Demo](https://img.shields.io/badge/Live_Demo-wholesaler--app--841b7.web.app-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)](https://wholesaler-app-841b7.web.app)
+    [![GitHub](https://img.shields.io/badge/Repo-wholesaler--app-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhanuGupta1/wholesaler-app)
 
-## GitHub Trophies
+    ---
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=bhanuGupta1&theme=tokyonight&no-frame=true&row=1&column=7&margin-w=5" width="95%"/>
-</div>
+    ## Experience & Externships
 
----
+    | Role | Organisation | Period | Responsibilities |
+    |------|-------------|--------|-----------------|
+    | **AI Engineer Intern** | AI Detectors Limited | Jun 2026 – Present | AI model testing & evaluation · dataset preparation & annotation · automation workflows QA · prompt engineering · research assistance · documentation writing · backend & frontend support · user testing & feedback · product improvement |
+    | **IoT Cyber Defense Externship** | Hydroficient Systems Ltd | Mar 2026 – May 2026 | Threat modelling on real IoT architectures · Python sensor telemetry analysis (HYDROLOGIC JSON data, Pandas) · attack surface mapping across sensors, gateways & cloud endpoints |
 
-<div align="center">
+    ---
 
-### Open to roles in: AI Security Engineering · AI/ML Testing · Red Teaming LLMs · AI Quality Assurance
+    ## Certifications & Credentials
 
-<img src="https://img.shields.io/badge/Available%20for-AI%20Security%20%26%20Testing%20Roles-00d9ff?style=for-the-badge&logoColor=white" />
+    | Certification | Issuer | Verify |
+    |--------------|--------|--------|
+    | Introduction to MCP (Model Context Protocol) | Anthropic | [verify](https://verify.skilljar.com/c/cn2w779hhksy) |
+    | Building with the Claude API | Anthropic | [verify](https://verify.skilljar.com/c/6yc3eeyjc2d2) |
+    | AWS Academy Generative AI Foundations | AWS | [verify](https://credly.com/badges/ae67df1c-57d7-4763-984a-55f188060e03) |
+    | AWS Academy Cloud Foundations | AWS | [verify](https://credly.com/badges/82c5c626-8d5c-4e2d-88e2-caaf5cf2f55a) |
+    | Postman API Fundamentals — Student Expert | Postman | [verify](https://badges.parchment.com/public/assertions/TG0zfonFSV6wMAsO4CxRWQ) |
 
-<br/><br/>
+    > **In Progress:** (ISC)² Certified in Cybersecurity · CompTIA Security+
 
-<a href="https://linkedin.com/in/bhanubengupta"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:bhanugupta2001@gmail.com"><img src="https://img.shields.io/badge/Email-bhanugupta2001%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://medium.com/@bhanugupta1"><img src="https://img.shields.io/badge/Medium-Read%20My%20Articles-12100E?style=for-the-badge&logo=medium&logoColor=white"/></a>
+    ---
 
-</div>
+    ## GitHub Stats
 
----
+    <div align="center">
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%"/>
-  </div>
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=bhanuGupta1&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhanuGupta1&layout=compact&langs_count=8&theme=tokyonight"/>
+
+    </div>
+
+    <div align="center">
+
+    [![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=bhanuGupta1&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4)](https://github.com/bhanuGupta1)
+
+    </div>
+
+    ---
+
+    <div align="center">
+
+    **Open to roles in:** AI Security Engineering · AI/ML Testing · Red Teaming LLMs · AI Quality Assurance
+
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%"/>
+
+    </div>
+</p>
+</p>
