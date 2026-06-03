@@ -81,74 +81,70 @@ highlights:
     <details>
     <summary><b>Test Automation & QA</b></summary>
 
-## Featured Projects
+    ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+    ![Cypress](https://img.shields.io/badge/Cypress-17202C?style=flat-square&logo=cypress&logoColor=white)
+    ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+    ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+    ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+    ![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-Security-red?style=flat-square)
 
-### AI Security Projects
+    </details>
 
-<table>
-<tr>
-<td width="50%">
+    <details>
+    <summary><b>Cloud & Dev</b></summary>
 
-**[Prompt Injection Defense Framework](https://github.com/bhanuGupta1/ai-security-portfolio-bhanu)**
+    ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+    ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+    ![React](https://img.shields.io/badge/React_18-61DAFB?style=flat-square&logo=react&logoColor=black)
+    ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+    ![Cloudflare](https://img.shields.io/badge/Cloudflare_Pages-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+    ![HuggingFace](https://img.shields.io/badge/Hugging_Face_Spaces-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 
-> OWASP LLM01 | FastAPI | Python | CI/CD
+    </details>
 
-- 55 attack patterns across 7 categories with compound risk scoring (0–100)
-- Shipped as FastAPI middleware, CLI tool, interactive browser demo, and reusable Python library
-- 78 tests across Python 3.10/3.11/3.12 via GitHub Actions matrix CI
-- Zero external deps on core detection engine
+    ---
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Render-46E3B7?style=flat-square)](https://ai-security-portfolio-bhanu.onrender.com)
-[![Repo](https://img.shields.io/badge/Repo-GitHub-181717?style=flat-square&logo=github)](https://github.com/bhanuGupta1/ai-security-portfolio-bhanu)
+    ## Featured Projects
 
-</td>
-<td width="50%">
+    ### AI Security Projects
 
-**[Adversarial Attacks on Transport AI](https://github.com/bhanuGupta1/ai-security-portfolio-bhanu)**
+    ---
 
-> MITRE ATLAS | PyTorch | Gradio | Hugging Face
+    #### ProofHire Shield — B2B SaaS CV Security Platform
 
-- FGSM + PGD from scratch in pure PyTorch — STOP signs → SPEED LIMIT (ε ≤ 0.03)
-- 5 MITRE ATLAS technique mappings (AML.T0043, T0015, T0000, T0024)
-- Interactive Gradio dashboard: epsilon slider, before/after, live audit log
-- 52 CPU-only tests, no downloads, clean CI
+    > **Python · FastAPI · React 18 · TypeScript · Tailwind · Stripe · Clerk · Neon Postgres**
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/spaces/BhanuGupta/adversarial-transport-attack)
-[![Repo](https://img.shields.io/badge/Repo-GitHub-181717?style=flat-square&logo=github)](https://github.com/bhanuGupta1/ai-security-portfolio-bhanu)
+    AI-augmented CV security platform that detects **prompt injection attacks**, **PII leaks**, and **AI-generated content** in candidate CVs — purpose-built for recruiters using AI hiring tools. Competing directly with HireIQ (Apprento.io) in the B2B HR-tech security space.
 
-</td>
-</tr>
-</table>
+    - **Zero-LLM heuristic detection engine**: 8 injection pattern types (instruction override, role reassignment, delimiter attacks, encoded payloads, etc.), 12 PII categories, and AI-text classifier — plus Groq/Anthropic-backed 7-dimension recruiter assessment
+    - **385 automated tests**, Codex adversarial reviews at HIGH=0
+    - **Full-stack SaaS** with Stripe billing (Free/Pro tiers at $29/mo), Clerk JWT auth + org multi-tenancy, Neon Postgres + Alembic migrations (8 migrations), token-bucket rate limiting (30 anon / 300 Pro req/min), and atomic quota enforcement closing a TOCTOU race condition
+    - **Deployed end-to-end**: Cloudflare Pages (React 18 + Vite frontend) + HuggingFace Spaces Docker (FastAPI backend) + Neon Postgres; request ID middleware, structured JSON logging, GitHub Actions CI on every commit
 
-### ML Engineering & AI Applications
+    [![Live Demo](https://img.shields.io/badge/Live_Demo-proofhire--shield.pages.dev-00D9FF?style=for-the-badge&logo=cloudflare&logoColor=white)](https://proofhire-shield.pages.dev)
+    [![GitHub](https://img.shields.io/badge/Repo-bhanuGupta1/Proofhire--shield-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhanuGupta1/Proofhire-shield)
 
-<table>
-<tr>
-<td width="50%">
+    ---
 
-**[AT Delay Prophet — Auckland Transport ML](https://github.com/bhanuGupta1/at-delay-prophet)**
+    #### Prompt Injection Defense Framework (PR-01)
 
-> XGBoost | LSTM | SHAP | Streamlit | GTFS-RT
+    > **Python · FastAPI · AI Security · OWASP LLM01**
 
-- R² 0.866 on held-out test set — live GTFS-RT feed at 961 bus trips/poll
-- XGBoost + LSTM sequence model with SHAP explainability waterfall charts
-- Open-Meteo weather integration, rolling delay features, real production data
-- Addresses gaps named in May 2025 Auditor-General AT report
+    Detection, sanitization, and middleware for LLM prompt injection attacks. Addresses **OWASP LLM01** — the #1 vulnerability in production AI systems. Shipped as FastAPI middleware, interactive browser demo, CLI tool, and reusable Python library.
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/spaces/BhanuGupta/at-delay-prophet)
-[![Repo](https://img.shields.io/badge/Repo-GitHub-181717?style=flat-square&logo=github)](https://github.com/bhanuGupta1/at-delay-prophet)
+    - **55 attack patterns** across 7 categories (direct override, persona injection, delimiter attacks, encoded attacks, indirect injection, context manipulation, jailbreak templates) with compound risk scoring (0–100)
+    - Zero external dependencies on the core detection engine; input sanitization pipeline, structured JSON logging, and alert thresholds
+    - **78 tests** across Python 3.10, 3.11, and 3.12 via GitHub Actions matrix CI
+    - Shipped as FastAPI middleware, CLI, and reusable library — all from one codebase deployed on Render
 
-</td>
-<td width="50%">
+    [![Live Demo](https://img.shields.io/badge/Live_Demo-ai--security--portfolio--bhanu.onrender.com-00D9FF?style=for-the-badge&logo=render&logoColor=white)](https://ai-security-portfolio-bhanu.onrender.com)
+    [![GitHub](https://img.shields.io/badge/Repo-ai--security--portfolio--bhanu_(PR--01)-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhanuGupta1/ai-security-portfolio-bhanu)
 
-**[GenAI Paper Review System](https://github.com/bhanuGupta1/paper-submission-system)**
+    ---
 
-> Claude API | Node.js | MCP | TF-IDF | MVC
+    #### Adversarial Attacks on Transport AI (PR-02)
 
-- Provider-agnostic LLM interface (swap model via environment variable)
-- Claude API for reviewer draft generation and abstract polishing
-- TF-IDF semantic reviewer matching, plagiarism scoring, AI-text screening (human-in-the-loop)
-- Five user roles: Author, Reviewer, Editor, Admin, Public Reader
+    > **Python · PyTorch · MITRE ATLAS · Gradio**
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Render-46E3B7?style=flat-square)](https://paper-submission-system.onrender.com)
 [![Repo](https://img.shields.io/badge/Repo-GitHub-181717?style=flat-square&logo=github)](https://github.com/bhanuGupta1/paper-submission-system)
