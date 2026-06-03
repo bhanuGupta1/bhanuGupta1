@@ -146,67 +146,81 @@ highlights:
 </tr>
 </table>
 
-    [![Live Demo](https://img.shields.io/badge/Live_Demo-HuggingFace_Spaces-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/spaces/BhanuGupta/adversarial-transport-attack)
-    [![GitHub](https://img.shields.io/badge/Repo-ai--security--portfolio--bhanu_(PR--02)-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhanuGupta1/ai-security-portfolio-bhanu)
+### ML Engineering & AI Applications
 
-    ---
+<table>
+<tr>
+<td width="50%" valign="top">
 
-    ### ML Engineering & AI Applications
+**[AT Delay Prophet — Auckland Transport ML](https://huggingface.co/spaces/BhanuGupta/at-delay-prophet)**
 
-    ---
+> XGBoost | LSTM | SHAP | Streamlit | GTFS-RT
 
-    #### AT Delay Prophet — Auckland Transport ML
+- R² 0.866 on held-out test set — live GTFS-RT feed at 961 bus trips/poll
+- XGBoost + LSTM sequence model with SHAP explainability waterfall charts
+- Open-Meteo weather integration, rolling delay features, real production data
+- Addresses gaps in May 2025 Auditor-General AT report
 
-    > **Python · XGBoost · LSTM · SHAP · Streamlit · GTFS-RT**
+[![Live Demo](https://img.shields.io/badge/Live_Demo-HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/spaces/BhanuGupta/at-delay-prophet)
+[![Repo](https://img.shields.io/badge/Repo-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhanuGupta1/at-delay-prophet)
 
-    End-to-end machine learning pipeline predicting Auckland bus delays from live GTFS-RT feed data. Built to directly address issues the Auditor-General flagged in May 2025 about AT's manual disruption management.
+</td>
+<td width="50%" valign="top">
 
-    - **Live ingestion** of AT's GTFS-RT API at 961 bus trips per poll, with rolling delay features, Open-Meteo weather data, and time-of-day signals
-    - **XGBoost regression** (R² 0.866 on held-out test set, SHAP explainability) and **LSTM sequence model** (PyTorch) trained on real Auckland route history
-    - **Streamlit dashboard** with live delay map and SHAP waterfall charts — real production data, not simulated
+**[GenAI Paper Review System](https://paper-submission-system.onrender.com)**
 
-    [![Live Demo](https://img.shields.io/badge/Live_Demo-HuggingFace_Spaces-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/spaces/BhanuGupta/at-delay-prophet)
-    [![GitHub](https://img.shields.io/badge/Repo-at--delay--prophet-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhanuGupta1/at-delay-prophet)
+> Claude API | Node.js | MCP | TF-IDF | MVC
 
-    ---
+- Provider-agnostic LLM interface (swap model via environment variable)
+- Claude API for reviewer draft generation and abstract polishing
+- TF-IDF semantic reviewer matching, plagiarism scoring, AI-text screening (human-in-the-loop)
+- Five user roles: Author, Reviewer, Editor, Admin, Public Reader
 
-    #### GenAI Paper Review System
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Render-00D9FF?style=for-the-badge&logo=render&logoColor=white)](https://paper-submission-system.onrender.com)
+[![Repo](https://img.shields.io/badge/Repo-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhanuGupta1/paper-submission-system)
 
-    > **Node.js · Express · Claude API · MCP · TF-IDF · MVC**
+</td>
+</tr>
+</table>
 
-    Redesigned academic submission platform into a GenAI-assisted decision support system across **five roles** (author, reviewer, editor, admin, public reader). Built on a provider-agnostic LLM interface so the model can be swapped via environment variable.
+### QA Engineering & Full-Stack
 
-    - **Provider-agnostic LLM interface** (swap model via env var); Claude API integration for reviewer draft generation and abstract polishing
-    - **TF-IDF semantic reviewer matching** (replacing random assignment), plagiarism similarity scoring, and AI-text screening — all advisory signals with human-in-the-loop oversight
-    - MVC scaffold, role-aware routing, bcrypt auth, multer file uploads, ExcelJS export across five user roles
+<table>
+<tr>
+<td width="50%" valign="top">
 
-    [![Live Demo](https://img.shields.io/badge/Live_Demo-paper--submission--system.onrender.com-00D9FF?style=for-the-badge&logo=render&logoColor=white)](https://paper-submission-system.onrender.com)
-    [![GitHub](https://img.shields.io/badge/Repo-paper--submission--system-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhanuGupta1/paper-submission-system)
+**[QA Portfolio — AI-Era Test Automation](https://github.com/bhanuGupta1/qa-portfolio-bhanu)**
 
-    ---
+> Playwright | Cypress | Postman | GitHub Actions | TypeScript
 
-    ### QA Engineering & Full-Stack
+- 87 Playwright tests (TypeScript, POM) across Chromium/Firefox/WebKit — 1.2 min parallel
+- 24 Cypress E2E tests (JavaScript, POM) + Newman CI/CD integration
+- 18 Postman requests, 47 assertions — CRUD, auth chains, schema validation
+- Manual testing on live SEEK NZ: 14 test cases, 6 defects with severity + evidence
 
-    ---
+[![Repo](https://img.shields.io/badge/Repo-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhanuGupta1/qa-portfolio-bhanu)
 
-    #### QA Portfolio — AI-Era Test Automation
+</td>
+<td width="50%" valign="top">
 
-    > **Playwright · Cypress · Postman · GitHub Actions · TypeScript**
+**[Wholesaler Inventory & Order System](https://wholesaler-app-841b7.web.app)**
 
-    Comprehensive QA portfolio showcasing manual testing, API testing, and E2E automation — built to demonstrate production-level test engineering skills.
+> React 18 | Firebase | Tailwind | Recharts | Vitest
 
-    - **87 Playwright tests** (TypeScript, POM) across Chromium/Firefox/WebKit — 1.2 min via parallel execution; GitHub Actions CI on every commit
-    - **24 Cypress E2E tests** (JavaScript, POM) + Newman CI/CD integration
-    - **18 Postman requests, 47 assertions** — CRUD, auth chains, schema validation
-    - **Manual testing on live SEEK NZ**: 14 test cases, 6 documented defects with severity, repro steps, and screenshot evidence
+- Role-based auth (Admin, Manager, Business, User), real-time inventory CRUD, order workflows
+- QR code scanning, invoice generation, dual-theme UI, Recharts analytics
+- Vitest test coverage — selected to present at AIC Careers Expo
 
-    [![GitHub](https://img.shields.io/badge/Repo-qa--portfolio--bhanu-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhanuGupta1/qa-portfolio-bhanu)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)](https://wholesaler-app-841b7.web.app)
+[![Repo](https://img.shields.io/badge/Repo-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhanuGupta1/wholesaler-app)
 
-    ---
+</td>
+</tr>
+</table>
 
-    #### Wholesaler Inventory & Order System
+---
 
-    > **React 18 · Firebase · Tailwind · Recharts · Vitest**
+## Experience & Externships
 
     Full-stack wholesale management platform with role-based access, real-time inventory, and analytics.
 
