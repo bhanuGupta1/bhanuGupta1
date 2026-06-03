@@ -5,18 +5,18 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&random=false&width=750&lines=AI+Security+%26+Adversarial+ML+Engineer;OWASP+LLM+Top+10+%7C+MITRE+ATLAS+Practitioner;AI+Test+Automation+%7C+Playwright+%2B+Cypress;FastAPI+%2B+PyTorch+%2B+AWS+Bedrock;Building+Production+AI+Systems+from+Scratch)](https://git.io/typing-svg)
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=bhanuGupta1&label=Profile%20views&color=00d9ff&style=flat-square" />
-  <a href="https://github.com/bhanuGupta1?tab=followers"><img src="https://img.shields.io/github/followers/bhanuGupta1?label=Followers&style=social" /></a>
-  <img src="https://img.shields.io/badge/Top%20Student%20Award-Otago%20Polytechnic-gold?style=flat-square&logo=graduation-cap" />
-  <img src="https://img.shields.io/badge/A%2B-11%20of%2014%20papers-brightgreen?style=flat-square" />
+<img src="https://komarev.com/ghpvc/?username=bhanuGupta1&label=Profile%20views&color=00d9ff&style=flat-square" />
+<a href="https://github.com/bhanuGupta1?tab=followers"><img src="https://img.shields.io/github/followers/bhanuGupta1?label=Followers&style=social" /></a>
+<img src="https://img.shields.io/badge/Top%20Student%20Award-Otago%20Polytechnic-gold?style=flat-square&logo=graduation-cap" />
+<img src="https://img.shields.io/badge/A%2B-11%20of%2014%20papers-brightgreen?style=flat-square" />
 </p>
 
 <p>
-  <a href="https://linkedin.com/in/bhanubengupta"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:bhanugupta2001@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://github.com/bhanuGupta1"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="https://medium.com/@bhanugupta1"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white"/></a>
-  <a href="https://profile.hackthebox.com/profile/019d15b5-69d8-7364-9318-8331d7e0f07e"><img src="https://img.shields.io/badge/HackTheBox-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black"/></a>
+<a href="https://linkedin.com/in/bhanubengupta"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:bhanugupta2001@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://github.com/bhanuGupta1"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://medium.com/@bhanugupta1"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white"/></a>
+<a href="https://profile.hackthebox.com/profile/019d15b5-69d8-7364-9318-8331d7e0f07e"><img src="https://img.shields.io/badge/HackTheBox-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black"/></a>
 </p>
 
 </div>
@@ -85,55 +85,66 @@ highlights:
 ![Cloudflare](https://img.shields.io/badge/Cloudflare_Pages-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![HuggingFace](https://img.shields.io/badge/Hugging_Face_Spaces-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 
-    ---
+---
 
-    ## Featured Projects
+## Featured Projects
 
-    ### AI Security Projects
+### AI Security Projects
 
-    ---
+<table>
+<tr>
+<td width="50%" valign="top">
 
-    #### ProofHire Shield — B2B SaaS CV Security Platform
+**[ProofHire Shield — B2B SaaS CV Security Platform](https://proofhire-shield.pages.dev)**
 
-    > **Python · FastAPI · React 18 · TypeScript · Tailwind · Stripe · Clerk · Neon Postgres**
+> Python | FastAPI | React 18 | Stripe | Clerk | Neon Postgres
 
-    AI-augmented CV security platform that detects **prompt injection attacks**, **PII leaks**, and **AI-generated content** in candidate CVs — purpose-built for recruiters using AI hiring tools. Competing directly with HireIQ (Apprento.io) in the B2B HR-tech security space.
+- AI-augmented CV security platform detecting **prompt injection**, **PII leaks**, and **AI-generated content** in candidate CVs
+- Zero-LLM heuristic engine: 8 injection pattern types, 12 PII categories, Groq/Anthropic 7-dimension recruiter assessment
+- **385 automated tests**, Stripe billing (Free/Pro $29/mo), Clerk JWT auth, token-bucket rate limiting, TOCTOU fix
+- Deployed: Cloudflare Pages + HuggingFace Spaces Docker + Neon Postgres
 
-    - **Zero-LLM heuristic detection engine**: 8 injection pattern types (instruction override, role reassignment, delimiter attacks, encoded payloads, etc.), 12 PII categories, and AI-text classifier — plus Groq/Anthropic-backed 7-dimension recruiter assessment
-    - **385 automated tests**, Codex adversarial reviews at HIGH=0
-    - **Full-stack SaaS** with Stripe billing (Free/Pro tiers at $29/mo), Clerk JWT auth + org multi-tenancy, Neon Postgres + Alembic migrations (8 migrations), token-bucket rate limiting (30 anon / 300 Pro req/min), and atomic quota enforcement closing a TOCTOU race condition
-    - **Deployed end-to-end**: Cloudflare Pages (React 18 + Vite frontend) + HuggingFace Spaces Docker (FastAPI backend) + Neon Postgres; request ID middleware, structured JSON logging, GitHub Actions CI on every commit
+[![Live Demo](https://img.shields.io/badge/Live_Demo-proofhire--shield.pages.dev-00D9FF?style=for-the-badge&logo=cloudflare&logoColor=white)](https://proofhire-shield.pages.dev)
+[![Repo](https://img.shields.io/badge/Repo-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhanuGupta1/Proofhire-shield)
 
-    [![Live Demo](https://img.shields.io/badge/Live_Demo-proofhire--shield.pages.dev-00D9FF?style=for-the-badge&logo=cloudflare&logoColor=white)](https://proofhire-shield.pages.dev)
-    [![GitHub](https://img.shields.io/badge/Repo-bhanuGupta1/Proofhire--shield-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhanuGupta1/Proofhire-shield)
+</td>
+<td width="50%" valign="top">
 
-    ---
+**[Prompt Injection Defense Framework](https://ai-security-portfolio-bhanu.onrender.com)**
 
-    #### Prompt Injection Defense Framework (PR-01)
+> OWASP LLM01 | FastAPI | Python | CI/CD
 
-    > **Python · FastAPI · AI Security · OWASP LLM01**
+- 55 attack patterns across 7 categories with compound risk scoring (0–100)
+- Shipped as FastAPI middleware, CLI tool, interactive browser demo, and reusable Python library
+- 78 tests across Python 3.10/3.11/3.12 via GitHub Actions matrix CI
+- Zero external deps on core detection engine
 
-    Detection, sanitization, and middleware for LLM prompt injection attacks. Addresses **OWASP LLM01** — the #1 vulnerability in production AI systems. Shipped as FastAPI middleware, interactive browser demo, CLI tool, and reusable Python library.
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Render-00D9FF?style=for-the-badge&logo=render&logoColor=white)](https://ai-security-portfolio-bhanu.onrender.com)
+[![Repo](https://img.shields.io/badge/Repo-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhanuGupta1/ai-security-portfolio-bhanu)
 
-    - **55 attack patterns** across 7 categories (direct override, persona injection, delimiter attacks, encoded attacks, indirect injection, context manipulation, jailbreak templates) with compound risk scoring (0–100)
-    - Zero external dependencies on the core detection engine; input sanitization pipeline, structured JSON logging, and alert thresholds
-    - **78 tests** across Python 3.10, 3.11, and 3.12 via GitHub Actions matrix CI
-    - Shipped as FastAPI middleware, CLI, and reusable library — all from one codebase deployed on Render
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-    [![Live Demo](https://img.shields.io/badge/Live_Demo-ai--security--portfolio--bhanu.onrender.com-00D9FF?style=for-the-badge&logo=render&logoColor=white)](https://ai-security-portfolio-bhanu.onrender.com)
-    [![GitHub](https://img.shields.io/badge/Repo-ai--security--portfolio--bhanu_(PR--01)-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhanuGupta1/ai-security-portfolio-bhanu)
+**[Adversarial Attacks on Transport AI](https://huggingface.co/spaces/BhanuGupta/adversarial-transport-attack)**
 
-    ---
+> MITRE ATLAS | PyTorch | Gradio | Hugging Face
 
-    #### Adversarial Attacks on Transport AI (PR-02)
+- FGSM + PGD from scratch in pure PyTorch — STOP signs → SPEED LIMIT (ε ≤ 0.03)
+- 5 MITRE ATLAS technique mappings (AML.T0043, T0015, T0000, T0024)
+- Interactive Gradio dashboard: epsilon slider, before/after, live audit log
+- 52 CPU-only tests, no downloads, clean CI
 
-    > **Python · PyTorch · MITRE ATLAS · Gradio**
+[![Live Demo](https://img.shields.io/badge/Live_Demo-HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/spaces/BhanuGupta/adversarial-transport-attack)
+[![Repo](https://img.shields.io/badge/Repo-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhanuGupta1/ai-security-portfolio-bhanu)
 
-    Demonstrates FGSM and PGD adversarial attacks on a 43-class traffic sign classifier. Imperceptible pixel perturbations (ε ≤ 0.03) cause reliable misclassification — **STOP signs classified as SPEED LIMIT**. Maps to MITRE ATLAS AML.T0043 (Craft Adversarial Data).
+</td>
+<td width="50%" valign="top">
 
-    - **FGSM and PGD from scratch in pure PyTorch** — no wrapper libraries; AttackResult dataclass captures prediction, confidence drop, perturbation norm, and success flag
-    - **Interactive Gradio dashboard** on Hugging Face Spaces: epsilon slider, before/after comparison, live audit log, FGSM vs PGD sweep chart
-    - **5 MITRE ATLAS technique mappings** (AML.T0043, AML.T0015, AML.T0000, AML.T0024); 52 CPU-only tests, no downloads, clean CI
+</td>
+</tr>
+</table>
 
     [![Live Demo](https://img.shields.io/badge/Live_Demo-HuggingFace_Spaces-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/spaces/BhanuGupta/adversarial-transport-attack)
     [![GitHub](https://img.shields.io/badge/Repo-ai--security--portfolio--bhanu_(PR--02)-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhanuGupta1/ai-security-portfolio-bhanu)
