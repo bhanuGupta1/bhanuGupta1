@@ -1,8 +1,11 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img alt="Bhanu Gupta, AI and full-stack engineer, Auckland" src="assets/banner-light.svg" width="100%">
+</picture>
 
-<img src="https://raw.githubusercontent.com/bhanuGupta1/bhanuGupta1/main/assets/header.svg" width="100%"/>
+I build AI products end to end, from the API and data pipeline to the UI, the test suite and the deploy, and I test them the way an attacker would. I finish a Bachelor of IT at Otago Polytechnic Auckland in December 2026 (Top Student Award, A+ in 12 of 16 papers) and I'm looking for **graduate software engineering, test automation or applied AI roles in New Zealand**.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&random=false&width=750&lines=AI+Full%2DStack+Engineer+%7C+Building+Production+AI+Systems;AI+Platform+%26+Cloud+Engineer+%7C+AWS+%2B+Docker+%2B+CI%2FCD;LLM+Security+%26+Adversarial+ML+%7C+OWASP+LLM+Top+10+%7C+MITRE+ATLAS;AI+Test+Automation+%7C+Playwright+%2B+Cypress;FastAPI+%2B+PyTorch+%2B+Next%2Ejs+%7C+Full%2DStack+from+Scratch)](https://git.io/typing-svg)
+[![Email](https://img.shields.io/badge/Email-bhanugupta2001%40gmail.com-0891B2?style=flat-square&logo=gmail&logoColor=white)](mailto:bhanugupta2001@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-bhanubengupta-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/bhanubengupta) [![Medium](https://img.shields.io/badge/Medium-bhanugupta1-12100E?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@bhanugupta1) [![HackTheBox](https://img.shields.io/badge/HackTheBox-profile-9FEF00?style=flat-square&logo=hackthebox&logoColor=black)](https://profile.hackthebox.com/profile/019d15b5-69d8-7364-9318-8331d7e0f07e)
 
 <p>
 <img src="https://komarev.com/ghpvc/?username=bhanuGupta1&label=Profile%20views&color=00d9ff&style=flat-square" />
