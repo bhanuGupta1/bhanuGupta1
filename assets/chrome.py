@@ -7,9 +7,10 @@ HEADS = {
     "featured": ("01", "FEATURED WORK"),
     "experience": ("02", "EXPERIENCE"),
     "projects": ("03", "MORE PROJECTS"),
-    "stack": ("04", "TECH STACK"),
-    "certs": ("05", "CERTIFICATIONS"),
-    "activity": ("06", "ACTIVITY"),
+    "lab": ("04", "SECURITY LAB"),
+    "stack": ("05", "TECH STACK"),
+    "certs": ("06", "CERTIFICATIONS"),
+    "activity": ("07", "ACTIVITY"),
 }
 PILLS = {"email": "EMAIL", "linkedin": "LINKEDIN", "medium": "MEDIUM", "hackthebox": "HACK THE BOX", "cv": "CV"}
 
