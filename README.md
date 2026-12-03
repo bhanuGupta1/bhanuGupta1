@@ -40,56 +40,6 @@ I build AI products end to end, from the API and data pipeline to the UI, the te
 </tr>
 </table>
 
-### ML Engineering & AI Applications
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**[AT Delay Prophet — Auckland Transport ML](https://huggingface.co/spaces/BhanuGupta/at-delay-prophet)**
-
-> XGBoost | LSTM | SHAP | Streamlit | GTFS-RT
-
-- R² 0.866 on held-out test set — live GTFS-RT feed at 961 bus trips/poll
-- XGBoost + LSTM sequence model with SHAP explainability waterfall charts
-- Open-Meteo weather integration, rolling delay features, real production data
-- Addresses gaps in May 2025 Auditor-General AT report
-
-[![Live Demo](https://img.shields.io/badge/Live_Demo-HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/spaces/BhanuGupta/at-delay-prophet)
-[![Repo](https://img.shields.io/badge/Repo-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhanuGupta1/at-delay-prophet)
-
-</td>
-<td width="50%" valign="top">
-
-**[GenAI Paper Review System](https://paper-submission-system.onrender.com)**
-
-> Claude API | Node.js | MCP | TF-IDF | MVC
-
-- Provider-agnostic LLM interface (swap model via environment variable)
-- Claude API for reviewer draft generation and abstract polishing
-- TF-IDF semantic reviewer matching, plagiarism scoring, AI-text screening (human-in-the-loop)
-- Five user roles: Author, Reviewer, Editor, Admin, Public Reader
-
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Render-00D9FF?style=for-the-badge&logo=render&logoColor=white)](https://paper-submission-system.onrender.com)
-[![Repo](https://img.shields.io/badge/Repo-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhanuGupta1/paper-submission-system)
-
-</td>
-</tr>
-</table>
-
-### QA Engineering & Full-Stack
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**[QA Portfolio — AI-Era Test Automation](https://github.com/bhanuGupta1/qa-portfolio-bhanu)**
-
-> Playwright | Cypress | Postman | GitHub Actions | TypeScript
-
-- 87 Playwright tests (TypeScript, POM) across Chromium/Firefox/WebKit — 1.2 min parallel
-- 24 Cypress E2E tests (JavaScript, POM) + Newman CI/CD integration
-- 18 Postman requests, 47 assertions — CRUD, auth chains, schema validation
 - Manual testing on live SEEK NZ: 14 test cases, 6 defects with severity + evidence
 
 [![Repo](https://img.shields.io/badge/Repo-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhanuGupta1/qa-portfolio-bhanu)
