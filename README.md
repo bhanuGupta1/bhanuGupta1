@@ -12,54 +12,30 @@ I build AI products end to end, from the API and data pipeline to the UI, the te
 <table>
 <tr>
 <td width="50%" valign="top">
-
-**[ProofHire Shield — B2B SaaS CV Security Platform](https://proofhire-shield.pages.dev)**
-
-> Python | FastAPI | React 18 | Stripe | Clerk | Neon Postgres
-
-- AI-augmented CV security platform detecting **prompt injection**, **PII leaks**, and **AI-generated content** in candidate CVs
-- Zero-LLM heuristic engine: 8 injection pattern types, 12 PII categories, Groq/Anthropic 7-dimension recruiter assessment
-- **385 automated tests**, Stripe billing (Free/Pro $29/mo), Clerk JWT auth, token-bucket rate limiting, TOCTOU fix
-- Deployed: Cloudflare Pages + HuggingFace Spaces Docker + Neon Postgres
-
-[![Live Demo](https://img.shields.io/badge/Live_Demo-proofhire--shield.pages.dev-00D9FF?style=for-the-badge&logo=cloudflare&logoColor=white)](https://proofhire-shield.pages.dev)
-[![Repo](https://img.shields.io/badge/Repo-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhanuGupta1/Proofhire-shield)
-
+<a href="https://proofhire-shield.pages.dev"><img src="assets/work/proofhire.png" alt="ProofHire Shield CV scanner"></a>
+<h3>ProofHire Shield</h3>
+<p>B2B SaaS that scans candidate CVs for hidden prompt injection, personal-data leaks and AI-generated text before they reach AI hiring tools. 385 automated tests, Stripe billing, Clerk auth, rate limiting.</p>
+<p><b>Python · FastAPI · React · Stripe · Neon Postgres</b><br><a href="https://proofhire-shield.pages.dev">Live site</a> · <a href="https://github.com/bhanuGupta1/Proofhire-shield">code</a></p>
 </td>
 <td width="50%" valign="top">
-
-**[Prompt Injection Defense Framework](https://ai-security-portfolio-bhanu.onrender.com)**
-
-> OWASP LLM01 | FastAPI | Python | CI/CD
-
-- 55 attack patterns across 7 categories with compound risk scoring (0–100)
-- Shipped as FastAPI middleware, CLI tool, interactive browser demo, and reusable Python library
-- 78 tests across Python 3.10/3.11/3.12 via GitHub Actions matrix CI
-- Zero external deps on core detection engine
-
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Render-00D9FF?style=for-the-badge&logo=render&logoColor=white)](https://ai-security-portfolio-bhanu.onrender.com)
-[![Repo](https://img.shields.io/badge/Repo-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhanuGupta1/ai-security-portfolio-bhanu)
-
+<a href="https://ai-security-portfolio-bhanu.onrender.com"><img src="assets/work/injection.png" alt="Prompt Injection Defense live demo"></a>
+<h3>Prompt Injection Defense</h3>
+<p>OWASP LLM01 detection with 55 attack patterns and compound risk scoring, shipped as FastAPI middleware, a CLI and a Python library. 78 tests on a Python 3.10 to 3.12 CI matrix.</p>
+<p><b>Python · FastAPI · GitHub Actions</b><br><a href="https://ai-security-portfolio-bhanu.onrender.com">Live demo</a> · <a href="https://github.com/bhanuGupta1/ai-security-portfolio-bhanu">code</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-**[Adversarial Attacks on Transport AI](https://huggingface.co/spaces/BhanuGupta/adversarial-transport-attack)**
-
-> MITRE ATLAS | PyTorch | Gradio | Hugging Face
-
-- FGSM + PGD from scratch in pure PyTorch — STOP signs → SPEED LIMIT (ε ≤ 0.03)
-- 5 MITRE ATLAS technique mappings (AML.T0043, T0015, T0000, T0024)
-- Interactive Gradio dashboard: epsilon slider, before/after, live audit log
-- 52 CPU-only tests, no downloads, clean CI
-
-[![Live Demo](https://img.shields.io/badge/Live_Demo-HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/spaces/BhanuGupta/adversarial-transport-attack)
-[![Repo](https://img.shields.io/badge/Repo-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhanuGupta1/ai-security-portfolio-bhanu)
-
+<a href="https://huggingface.co/spaces/BhanuGupta/at-delay-prophet"><img src="assets/work/atdelay.png" alt="AT Delay Prophet model comparison chart"></a>
+<h3>AT Delay Prophet</h3>
+<p>Predicts Auckland Transport bus delays from the live GTFS-RT feed and weather. XGBoost reaches R² 0.866 on held-out data, with SHAP explanations in a Streamlit dashboard.</p>
+<p><b>Python · XGBoost · LSTM · SHAP · Streamlit</b><br><a href="https://huggingface.co/spaces/BhanuGupta/at-delay-prophet">Live demo</a> · <a href="https://github.com/bhanuGupta1/at-delay-prophet">code</a></p>
 </td>
 <td width="50%" valign="top">
-
+<a href="https://github.com/bhanuGupta1/qa-portfolio-bhanu"><img src="assets/work/qa.png" alt="Postman run with 47 passing assertions"></a>
+<h3>QA and test automation</h3>
+<p>87 Playwright tests across Chromium, Firefox and WebKit in 1.2 minutes, 24 Cypress end-to-end tests, and a Postman and Newman API suite with 47 assertions, all in CI.</p>
+<p><b>TypeScript · Playwright · Cypress · Postman</b><br><a href="https://github.com/bhanuGupta1/qa-portfolio-bhanu">code and evidence</a></p>
 </td>
 </tr>
 </table>
