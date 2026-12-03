@@ -3,8 +3,8 @@
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/banner-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Bhanu Gupta, AI and full-stack engineer who ships tested software, Auckland" src="assets/banner-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/flythrough-dark.svg">
+  <img alt="Bhanu Gupta, AI and full-stack engineer who ships tested software, Auckland" src="assets/flythrough-light.svg" width="100%">
 </picture>
 
 I build AI products end to end, from the API and data pipeline to the UI, the test suite and the deploy, and I test them the way an attacker would. Bachelor of IT, Otago Polytechnic Auckland, December 2026 (Top Student Award, A+ in 12 of 16 papers).
@@ -12,17 +12,15 @@ I build AI products end to end, from the API and data pipeline to the UI, the te
 <p><a href="mailto:bhanugupta2001@gmail.com"><img alt="Email" src="assets/pill-email-dark.svg" height="36"></a> <a href="https://linkedin.com/in/bhanubengupta"><img alt="LinkedIn" src="assets/pill-linkedin-dark.svg" height="36"></a> <a href="https://medium.com/@bhanugupta1"><img alt="Medium" src="assets/pill-medium-dark.svg" height="36"></a> <a href="https://profile.hackthebox.com/profile/019d15b5-69d8-7364-9318-8331d7e0f07e"><img alt="Hack The Box" src="assets/pill-hackthebox-dark.svg" height="36"></a> <a href="assets/Bhanu-Gupta-CV.pdf"><img alt="CV" src="assets/pill-cv-dark.svg" height="36"></a></p>
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/harbour-dark.svg">
+  <img alt="Auckland harbour instrument strip with the weather at the last update" src="assets/harbour-light.svg" width="100%">
+</picture>
+
+<picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/terminal-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/terminal-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
   <img alt="Terminal card with Bhanu's role, focus and GitHub stats" src="assets/terminal-light.svg" width="100%">
-</picture>
-
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/console-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/console-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/console-dark.svg">
-  <img alt="Animated terminal: ProofHire Shield blocks a prompt injection hidden in a CV, redacts personal data, and CI passes" src="assets/console-light.svg" width="100%">
 </picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img alt="" src="assets/divider-light.svg" width="100%"></picture>
@@ -32,6 +30,13 @@ I build AI products end to end, from the API and data pipeline to the UI, the te
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/head-featured-dark.svg">
   <img alt="Featured work" src="assets/head-featured-light.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/intercept-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/intercept-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/intercept-dark.svg">
+  <img alt="Animated scene: a prompt-injection beam hits ProofHire Shield, the personal data is redacted and the tests pass" src="assets/intercept-light.svg" width="100%">
 </picture>
 
 <table>
@@ -64,6 +69,41 @@ I build AI products end to end, from the API and data pipeline to the UI, the te
 </td>
 </tr>
 </table>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/xray-dark.svg">
+  <img alt="ProofHire Shield CV card: switch GitHub between dark and light theme to X-ray it" src="assets/xray-light.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/departures-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/departures-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/departures-dark.svg">
+  <img alt="Departures board listing Bhanu's projects and their status" src="assets/departures-light.svg" width="100%">
+</picture>
+
+<details>
+<summary><b>ProofHire Shield architecture</b></summary>
+
+```mermaid
+%%{init: {"theme": "base", "themeVariables": {"background": "#060d24", "primaryColor": "#0d2350", "primaryTextColor": "#f8fafc", "primaryBorderColor": "#22d3ee", "lineColor": "#22d3ee", "secondaryColor": "#16306a", "tertiaryColor": "#081534", "fontFamily": "ui-monospace, Consolas, monospace"}}}%%
+flowchart LR
+    CV([Candidate CV<br/>PDF · DOCX · TXT]) --> UI[React app<br/>Cloudflare Pages]
+    UI -->|Clerk JWT| API[FastAPI<br/>Hugging Face Spaces]
+    API --> RL{{Rate limit<br/>+ quota}}
+    RL --> INJ[Injection engine<br/>8 pattern types]
+    RL --> PII[PII detector<br/>12 categories]
+    INJ --> GATE{Risk gate}
+    PII --> GATE
+    GATE -->|safe, redacted| LLM[Groq / Anthropic<br/>recruiter assessment]
+    GATE -->|blocked| AUD[(Audit log)]
+    LLM --> DB[(Neon Postgres)]
+    API --> PAY[Stripe billing]
+    classDef danger fill:#3b0a0a,stroke:#f87171,color:#fecaca
+    class GATE danger
+```
+
+</details>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img alt="" src="assets/divider-light.svg" width="100%"></picture>
 
