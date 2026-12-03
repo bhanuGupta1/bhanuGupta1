@@ -40,67 +40,40 @@ I build AI products end to end, from the API and data pipeline to the UI, the te
 </tr>
 </table>
 
-- Manual testing on live SEEK NZ: 14 test cases, 6 defects with severity + evidence
-
-[![Repo](https://img.shields.io/badge/Repo-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhanuGupta1/qa-portfolio-bhanu)
-
-</td>
-<td width="50%" valign="top">
-
-**[Wholesaler Inventory & Order System](https://wholesaler-app-841b7.web.app)**
-
-> React 18 | Firebase | Tailwind | Recharts | Vitest
-
-- Role-based auth (Admin, Manager, Business, User), real-time inventory CRUD, order workflows
-- QR code scanning, invoice generation, dual-theme UI, Recharts analytics
-- Vitest test coverage — selected to present at AIC Careers Expo
-
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)](https://wholesaler-app-841b7.web.app)
-[![Repo](https://img.shields.io/badge/Repo-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhanuGupta1/wholesaler-app)
-
-</td>
-</tr>
-</table>
-
-### Relationship Intelligence & AI
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**[Relata — Relationship Intelligence OS](https://relata-app.onrender.com/)**
-
-> FastAPI | Groq | React | Prisma | Render
-
-- Turns community conversations into trusted, **human-approved** introductions with auditable confidence scoring
-- Injection-screened + PII-redacted signal capture, Groq extraction, human-in-the-loop Memory Inbox
-- Evidence-backed intro queue + impact reporting; pytest core-loop E2E on mock provider
-- Voice-capture feature shipped via PR
-
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Render-00D9FF?style=for-the-badge&logo=render&logoColor=white)](https://relata-app.onrender.com/)
-[![Repo](https://img.shields.io/badge/Repo-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhanuGupta1/Relata)
-
-</td>
-<td width="50%" valign="top">
-
-</td>
-</tr>
-</table>
-
-
----
-
 ## Experience
 
-| Role | Organisation | Period | Responsibilities |
-|------|-------------|--------|-----------------|
-| **AI Systems Technical Lead & Platform Architect** | India New Zealand Business Council (INZBC) · Auckland, NZ · Contract | Jul 2026 – Present | Technical leadership and architecture for a new AI platform · backend, data and cloud engineering with security and auditability built in · applied LLM engineering with human-in-the-loop review and evaluation · delivery ownership across code review, CI/CD and deployment |
-| **AI & Full Stack Software Engineering Intern** | Eccuity (formerly Gembot AI) · Auckland, NZ · Hybrid | Jun 2026 – Present | End-to-end feature delivery across a modern GraphQL / Prisma stack · performance-minded engineering on both server and client · rigorous evaluation and testing of AI models & chatbots · quality engineering and continuous product improvement |
-| **AI Engineer Intern · Full-Stack** | AI Detectors Limited · Auckland, NZ · Remote | May 2026 – Present | Building and hardening production AI features across the full stack · adversarial testing and evaluation of AI models & chatbots · automation-driven quality engineering · shipping reliable, user-facing improvements in a fast-moving product team |
+**Digital Systems & AI Coordinator, Ramwall Group** · Auckland · Aug 2026 to present<br>
+AI-enabled workflows and automation for internal business processes, integrations between Microsoft 365, accounting, CRM and reporting tools, and internal AI tools with short user guides.
 
----
+**AI & Full-Stack Software Engineering Intern, eccuity** · Auckland · Jun 2026 to present<br>
+Production code on a live fintech investing and trading platform: React and TypeScript on the front end, GraphQL and Node on the back end, in an Nx monorepo. I also test the platform's AI assistant for security and robustness.
 
-## Certifications & Credentials
+**AI Systems Technical Lead & Platform Architect, India New Zealand Business Council** · Industry capstone · Jul 2026 to present<br>
+Architecture and technical lead for a four-person team: 133 merged PRs across 3 repos, GitHub Actions CI/CD and Docker, append-only decision records, fail-closed validation and PII redaction.
+
+**Full-Stack Software Engineering Intern, AI Detectors Limited (AI Sentinels)** · Remote · May to Oct 2026<br>
+Interview IQ (tailored CVs, job-match scoring, AI mock interviews) and the AutoMark marking app, in Java (Spring Boot), Python, React and Next.js, with Stripe subscriptions and AWS (CloudFront, S3, ECS) via Terraform.
+
+## More projects
+
+- [Adversarial Attacks on Transport AI](https://huggingface.co/spaces/BhanuGupta/adversarial-transport-attack): FGSM and PGD from scratch in PyTorch, mapped to MITRE ATLAS.
+- [GenAI Paper Review System](https://github.com/bhanuGupta1/paper-submission-system): peer-review workflow with a provider-agnostic LLM layer and TF-IDF reviewer matching.
+- [Relata](https://github.com/bhanuGupta1/Relata): turns community conversations into human-approved introductions, with injection screening and PII redaction.
+- [Wholesaler Inventory & Order System](https://github.com/bhanuGupta1/wholesaler-app): role-based React and Firebase app, presented at the AIC Careers Expo.
+
+## Tech stack
+
+| Area | Tools |
+| --- | --- |
+| Languages | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) |
+| AI and ML | ![Claude API](https://img.shields.io/badge/Claude_API-191919?style=flat-square&logo=anthropic&logoColor=white) ![AWS Bedrock](https://img.shields.io/badge/AWS_Bedrock-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat-square) ![SHAP](https://img.shields.io/badge/SHAP-FF0051?style=flat-square) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black) |
+| LLM security | ![OWASP LLM Top 10](https://img.shields.io/badge/OWASP_LLM_Top_10-000000?style=flat-square&logo=owasp&logoColor=white) ![MITRE ATLAS](https://img.shields.io/badge/MITRE_ATLAS-B91C1C?style=flat-square) ![Adversarial ML](https://img.shields.io/badge/Adversarial_ML-5C6178?style=flat-square) |
+| Backend | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) |
+| Frontend | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) |
+| Testing | ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) ![Cypress](https://img.shields.io/badge/Cypress-17202C?style=flat-square&logo=cypress&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) |
+| Cloud and delivery | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white) |
+
+## Certifications
 
 | Certification | Issuer | Verify |
 |--------------|--------|--------|
