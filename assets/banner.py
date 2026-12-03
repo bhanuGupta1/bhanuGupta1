@@ -63,55 +63,36 @@ def scene(L, t):
             f'<g filter="url(#lift)">{"".join(parts)}</g>')
 
 
-def prism(node, t, hero=False):
-    x, y, r, h, label = node
-    base, top = hexagon(x, y, r), hexagon(x, y - h, r)
-    c = {k: t[("hero_" if hero else "") + k] for k in ("top", "left", "right", "label")}
-    # Vertices 0..5 run clockwise from the right; 0,1,2,3 are the visible front edges.
-    faces = [
-        (base[0], base[1], top[1], top[0], c["right"]),
-        (base[1], base[2], top[2], top[1], c["left"]),
-        (base[2], base[3], top[3], top[2], c["left"]),
-    ]
-    out = ["<g>"]
-    out += [f'<polygon points="{pts(f[:4])}" fill="{f[4]}" stroke="{t["edge"]}" stroke-opacity=".55" stroke-width="1"/>'
-            for f in faces]
-    out.append(f'<polygon points="{pts(top)}" fill="{c["top"]}" stroke="{t["edge"]}" stroke-width="1.2"/>')
-    size = 15 if hero else 9
-    out.append(f'<text x="{x}" y="{y - h + size * 0.35:.1f}" text-anchor="middle" font-size="{size}" '
-               f'font-weight="700" letter-spacing="1.5" fill="{c["label"]}" class="mono">{label}</text>')
-    out.append("</g>")
-    return "\n".join(out)
-
-
-def grid(t):
-    lines, step = [], 44
-    for i in range(-14, 30):
-        x0 = 560 + i * step
-        lines.append(f'<line x1="{x0}" y1="{H}" x2="{x0 + 2 * H}" y2="0"/>')
-        lines.append(f'<line x1="{x0}" y1="0" x2="{x0 + 2 * H}" y2="{H}"/>')
+def grid(h, t):
+    lines = []
+    for i in range(-20, 40):
+        x0 = i * 44 - h
+        lines.append(f'<line x1="{x0}" y1="{h}" x2="{x0 + 2 * h}" y2="0"/>')
+        lines.append(f'<line x1="{x0}" y1="0" x2="{x0 + 2 * h}" y2="{h}"/>')
     return (f'<g stroke="{t["grid"]}" stroke-opacity="{t["grid_op"]}" stroke-width="1" '
             f'mask="url(#fade)">{"".join(lines)}</g>')
 
 
-def banner(name, t):
-    nodes = NODES + [HERO]
-    links = "".join(
-        f'<line x1="{nodes[a][0]}" y1="{nodes[a][1] - nodes[a][3] / 2:.0f}" '
-        f'x2="{nodes[b][0]}" y2="{nodes[b][1] - nodes[b][3] / 2:.0f}"/>' for a, b in LINKS)
-    # Draw back-to-front so nearer prisms overlap farther ones.
-    x, y, r, h, label = HERO
-    # Lower slabs are drawn first; only the top slab is highlighted and labelled.
-    stack = [prism((x, y - i * (h + LAYER_GAP), r, h, label if i == HERO_LAYERS - 1 else ""), t,
-                   i == HERO_LAYERS - 1) for i in range(HERO_LAYERS)]
-    hero = '<g class="hero">' + "\n".join(stack) + "</g>"
-    scene = "\n".join(hero if n is HERO else prism(n, t) for n in sorted(nodes, key=lambda n: n[1]))
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Bhanu Gupta, AI and full-stack software engineer, Auckland">
-<defs>
+STYLE = """
+  .hero { animation: float 7s ease-in-out infinite; }
+  .breathe { animation: breathe 5.5s ease-in-out infinite; }
+  .pulse { animation: pulse 3.5s ease-in-out infinite; }
+  .packet { offset-rotate: 0deg; animation: travel 3.2s linear infinite; }
+  .ping { transform-origin: center; transform-box: fill-box; animation: ping 2.6s ease-out infinite; }
+  @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+  @keyframes breathe { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+  @keyframes pulse { 0%,100% { stroke-opacity: .25; } 50% { stroke-opacity: .7; } }
+  @keyframes travel { 0% { offset-distance: 0%; opacity: 0; } 15% { opacity: 1; } 85% { opacity: 1; } 100% { offset-distance: 100%; opacity: 0; } }
+  @keyframes ping { 0% { transform: scale(1); opacity: .8; } 100% { transform: scale(3.2); opacity: 0; } }
+"""
+
+
+def defs(w, h, t, fade):
+    return f'''
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{t["bg1"]}"/><stop offset="1" stop-color="{t["bg2"]}"/></linearGradient>
-  <radialGradient id="glow" cx="78%" cy="58%" r="42%"><stop offset="0" stop-color="{t["glow"]}" stop-opacity=".22"/><stop offset="1" stop-color="{t["glow"]}" stop-opacity="0"/></radialGradient>
-  <linearGradient id="fadeg" x1="0" x2="1"><stop offset=".38" stop-color="#fff" stop-opacity="0"/><stop offset=".62" stop-color="#fff"/></linearGradient>
-  <mask id="fade"><rect width="{W}" height="{H}" fill="url(#fadeg)"/></mask>
+  <radialGradient id="glow" cx="{fade["cx"]}" cy="{fade["cy"]}" r="45%"><stop offset="0" stop-color="{t["glow"]}" stop-opacity=".22"/><stop offset="1" stop-color="{t["glow"]}" stop-opacity="0"/></radialGradient>
+  <linearGradient id="fadeg" x1="{fade["x1"]}" y1="{fade["y1"]}" x2="{fade["x2"]}" y2="{fade["y2"]}"><stop offset=".38" stop-color="#fff" stop-opacity="0"/><stop offset=".62" stop-color="#fff"/></linearGradient>
+  <mask id="fade"><rect width="{w}" height="{h}" fill="url(#fadeg)"/></mask>
   <filter id="lift" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#000" flood-opacity=".35"/></filter>
   <clipPath id="card"><rect width="{W}" height="{H}" rx="16"/></clipPath>
 </defs>
