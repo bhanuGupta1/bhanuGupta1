@@ -44,3 +44,48 @@
 <polygon points="1011.0,192.0 983.0,216.2 927.0,216.2 899.0,192.0 927.0,167.8 983.0,167.8" fill="#ffffff" stroke="#0891b2" stroke-width="1.2"/>
 <text x="955" y="195.2" text-anchor="middle" font-size="9" font-weight="700" letter-spacing="1.5" fill="#0f172a" class="mono"></text>
 </g>
+<g>
+<polygon points="1011.0,178.0 983.0,202.2 983.0,172.2 1011.0,148.0" fill="#c3d2e4" stroke="#0891b2" stroke-opacity=".55" stroke-width="1"/>
+<polygon points="983.0,202.2 927.0,202.2 927.0,172.2 983.0,172.2" fill="#dbe5f1" stroke="#0891b2" stroke-opacity=".55" stroke-width="1"/>
+<polygon points="927.0,202.2 899.0,178.0 899.0,148.0 927.0,172.2" fill="#dbe5f1" stroke="#0891b2" stroke-opacity=".55" stroke-width="1"/>
+<polygon points="1011.0,148.0 983.0,172.2 927.0,172.2 899.0,148.0 927.0,123.8 983.0,123.8" fill="#ffffff" stroke="#0891b2" stroke-width="1.2"/>
+<text x="955" y="151.2" text-anchor="middle" font-size="9" font-weight="700" letter-spacing="1.5" fill="#0f172a" class="mono"></text>
+</g>
+<g>
+<polygon points="1011.0,134.0 983.0,158.2 983.0,128.2 1011.0,104.0" fill="#155e75" stroke="#0891b2" stroke-opacity=".55" stroke-width="1"/>
+<polygon points="983.0,158.2 927.0,158.2 927.0,128.2 983.0,128.2" fill="#0e7490" stroke="#0891b2" stroke-opacity=".55" stroke-width="1"/>
+<polygon points="927.0,158.2 899.0,134.0 899.0,104.0 927.0,128.2" fill="#0e7490" stroke="#0891b2" stroke-opacity=".55" stroke-width="1"/>
+<polygon points="1011.0,104.0 983.0,128.2 927.0,128.2 899.0,104.0 927.0,79.8 983.0,79.8" fill="#0891b2" stroke="#0891b2" stroke-width="1.2"/>
+<text x="955" y="109.2" text-anchor="middle" font-size="15" font-weight="700" letter-spacing="1.5" fill="#ffffff" class="mono">AI</text>
+</g></g>
+<g>
+<polygon points="766.0,250.0 748.0,265.6 748.0,235.6 766.0,220.0" fill="#c3d2e4" stroke="#0891b2" stroke-opacity=".55" stroke-width="1"/>
+<polygon points="748.0,265.6 712.0,265.6 712.0,235.6 748.0,235.6" fill="#dbe5f1" stroke="#0891b2" stroke-opacity=".55" stroke-width="1"/>
+<polygon points="712.0,265.6 694.0,250.0 694.0,220.0 712.0,235.6" fill="#dbe5f1" stroke="#0891b2" stroke-opacity=".55" stroke-width="1"/>
+<polygon points="766.0,220.0 748.0,235.6 712.0,235.6 694.0,220.0 712.0,204.4 748.0,204.4" fill="#ffffff" stroke="#0891b2" stroke-width="1.2"/>
+<text x="730" y="223.2" text-anchor="middle" font-size="9" font-weight="700" letter-spacing="1.5" fill="#0f172a" class="mono">TESTS</text>
+</g>
+<g>
+<polygon points="1123.0,268.0 1104.0,284.5 1104.0,250.5 1123.0,234.0" fill="#c3d2e4" stroke="#0891b2" stroke-opacity=".55" stroke-width="1"/>
+<polygon points="1104.0,284.5 1066.0,284.5 1066.0,250.5 1104.0,250.5" fill="#dbe5f1" stroke="#0891b2" stroke-opacity=".55" stroke-width="1"/>
+<polygon points="1066.0,284.5 1047.0,268.0 1047.0,234.0 1066.0,250.5" fill="#dbe5f1" stroke="#0891b2" stroke-opacity=".55" stroke-width="1"/>
+<polygon points="1123.0,234.0 1104.0,250.5 1066.0,250.5 1047.0,234.0 1066.0,217.5 1104.0,217.5" fill="#ffffff" stroke="#0891b2" stroke-width="1.2"/>
+<text x="1085" y="237.2" text-anchor="middle" font-size="9" font-weight="700" letter-spacing="1.5" fill="#0f172a" class="mono">API</text>
+</g>
+<g>
+<polygon points="886.0,290.0 868.0,305.6 868.0,281.6 886.0,266.0" fill="#c3d2e4" stroke="#0891b2" stroke-opacity=".55" stroke-width="1"/>
+<polygon points="868.0,305.6 832.0,305.6 832.0,281.6 868.0,281.6" fill="#dbe5f1" stroke="#0891b2" stroke-opacity=".55" stroke-width="1"/>
+<polygon points="832.0,305.6 814.0,290.0 814.0,266.0 832.0,281.6" fill="#dbe5f1" stroke="#0891b2" stroke-opacity=".55" stroke-width="1"/>
+<polygon points="886.0,266.0 868.0,281.6 832.0,281.6 814.0,266.0 832.0,250.4 868.0,250.4" fill="#ffffff" stroke="#0891b2" stroke-width="1.2"/>
+<text x="850" y="269.1" text-anchor="middle" font-size="9" font-weight="700" letter-spacing="1.5" fill="#0f172a" class="mono">CLOUD</text>
+</g>
+  </g>
+  <g class="sans">
+    <circle cx="66" cy="78" r="3.5" fill="#0369a1"/>
+    <text x="80" y="83" class="mono" font-size="13" letter-spacing="2.2" fill="#64748b">AUCKLAND, NZ  ·  BIT GRADUATE, DEC 2026</text>
+    <text x="62" y="150" font-size="60" font-weight="700" letter-spacing="-1.5" fill="#0f172a">Bhanu Gupta</text>
+    <text x="64" y="196" font-size="25" fill="#334155">AI &amp; full-stack engineer who ships <tspan class="serif" font-style="italic" fill="#0369a1">tested</tspan> software.</text>
+    <text x="64" y="250" class="mono" font-size="13" letter-spacing="1.2" fill="#64748b">TEST AUTOMATION  ·  APPLIED AI  ·  LLM SECURITY  ·  CLOUD</text>
+  </g>
+</g>
+</svg>
