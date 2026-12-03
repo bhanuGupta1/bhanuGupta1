@@ -1,24 +1,49 @@
+<a id="readme-top"></a>
+
 <picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/banner-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Bhanu Gupta, AI and full-stack engineer, Auckland" src="assets/banner-light.svg" width="100%">
+  <img alt="Bhanu Gupta, AI and full-stack engineer who ships tested software, Auckland" src="assets/banner-light.svg" width="100%">
 </picture>
 
-I build AI products end to end, from the API and data pipeline to the UI, the test suite and the deploy, and I test them the way an attacker would. I finish a Bachelor of IT at Otago Polytechnic Auckland in December 2026 (Top Student Award, A+ in 12 of 16 papers) and I'm looking for **graduate software engineering, test automation or applied AI roles in New Zealand**.
+I build AI products end to end, from the API and data pipeline to the UI, the test suite and the deploy, and I test them the way an attacker would. Bachelor of IT, Otago Polytechnic Auckland, December 2026 (Top Student Award, A+ in 12 of 16 papers).
 
-[![Email](https://img.shields.io/badge/Email-bhanugupta2001%40gmail.com-0891B2?style=flat-square&logo=gmail&logoColor=white)](mailto:bhanugupta2001@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-bhanubengupta-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/bhanubengupta) [![Medium](https://img.shields.io/badge/Medium-bhanugupta1-12100E?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@bhanugupta1) [![HackTheBox](https://img.shields.io/badge/HackTheBox-profile-9FEF00?style=flat-square&logo=hackthebox&logoColor=black)](https://profile.hackthebox.com/profile/019d15b5-69d8-7364-9318-8331d7e0f07e)
+<p><a href="mailto:bhanugupta2001@gmail.com"><img alt="Email" src="assets/pill-email-dark.svg" height="36"></a> <a href="https://linkedin.com/in/bhanubengupta"><img alt="LinkedIn" src="assets/pill-linkedin-dark.svg" height="36"></a> <a href="https://medium.com/@bhanugupta1"><img alt="Medium" src="assets/pill-medium-dark.svg" height="36"></a> <a href="https://profile.hackthebox.com/profile/019d15b5-69d8-7364-9318-8331d7e0f07e"><img alt="Hack The Box" src="assets/pill-hackthebox-dark.svg" height="36"></a></p>
 
-## Featured work
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/terminal-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/terminal-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
+  <img alt="Terminal card with Bhanu's role, focus and GitHub stats" src="assets/terminal-light.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/console-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/console-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/console-dark.svg">
+  <img alt="Animated terminal: ProofHire Shield blocks a prompt injection hidden in a CV, redacts personal data, and CI passes" src="assets/console-light.svg" width="100%">
+</picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img alt="" src="assets/divider-light.svg" width="100%"></picture>
+
+<a id="featured-work"></a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/head-featured-dark.svg">
+  <img alt="Featured work" src="assets/head-featured-light.svg" width="100%">
+</picture>
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://proofhire-shield.pages.dev"><img src="assets/work/proofhire.png" alt="ProofHire Shield CV scanner"></a>
+<a href="https://proofhire-shield.pages.dev"><img src="assets/work/proofhire.webp" alt="ProofHire Shield CV scanner"></a>
 <h3>ProofHire Shield</h3>
 <p>B2B SaaS that scans candidate CVs for hidden prompt injection, personal-data leaks and AI-generated text before they reach AI hiring tools. 385 automated tests, Stripe billing, Clerk auth, rate limiting.</p>
 <p><b>Python · FastAPI · React · Stripe · Neon Postgres</b><br><a href="https://proofhire-shield.pages.dev">Live site</a> · <a href="https://github.com/bhanuGupta1/Proofhire-shield">code</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://ai-security-portfolio-bhanu.onrender.com"><img src="assets/work/injection.png" alt="Prompt Injection Defense live demo"></a>
+<a href="https://ai-security-portfolio-bhanu.onrender.com"><img src="assets/work/injection.webp" alt="Prompt Injection Defense live demo"></a>
 <h3>Prompt Injection Defense</h3>
 <p>OWASP LLM01 detection with 55 attack patterns and compound risk scoring, shipped as FastAPI middleware, a CLI and a Python library. 78 tests on a Python 3.10 to 3.12 CI matrix.</p>
 <p><b>Python · FastAPI · GitHub Actions</b><br><a href="https://ai-security-portfolio-bhanu.onrender.com">Live demo</a> · <a href="https://github.com/bhanuGupta1/ai-security-portfolio-bhanu">code</a></p>
@@ -26,13 +51,13 @@ I build AI products end to end, from the API and data pipeline to the UI, the te
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://huggingface.co/spaces/BhanuGupta/at-delay-prophet"><img src="assets/work/atdelay.png" alt="AT Delay Prophet model comparison chart"></a>
+<a href="https://huggingface.co/spaces/BhanuGupta/at-delay-prophet"><img src="assets/work/atdelay.webp" alt="AT Delay Prophet model comparison chart"></a>
 <h3>AT Delay Prophet</h3>
 <p>Predicts Auckland Transport bus delays from the live GTFS-RT feed and weather. XGBoost reaches R² 0.866 on held-out data, with SHAP explanations in a Streamlit dashboard.</p>
 <p><b>Python · XGBoost · LSTM · SHAP · Streamlit</b><br><a href="https://huggingface.co/spaces/BhanuGupta/at-delay-prophet">Live demo</a> · <a href="https://github.com/bhanuGupta1/at-delay-prophet">code</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/bhanuGupta1/qa-portfolio-bhanu"><img src="assets/work/qa.png" alt="Postman run with 47 passing assertions"></a>
+<a href="https://github.com/bhanuGupta1/qa-portfolio-bhanu"><img src="assets/work/qa.webp" alt="Postman run with 47 passing assertions"></a>
 <h3>QA and test automation</h3>
 <p>87 Playwright tests across Chromium, Firefox and WebKit in 1.2 minutes, 24 Cypress end-to-end tests, and a Postman and Newman API suite with 47 assertions, all in CI.</p>
 <p><b>TypeScript · Playwright · Cypress · Postman</b><br><a href="https://github.com/bhanuGupta1/qa-portfolio-bhanu">code and evidence</a></p>
@@ -40,7 +65,23 @@ I build AI products end to end, from the API and data pipeline to the UI, the te
 </tr>
 </table>
 
-## Experience
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img alt="" src="assets/divider-light.svg" width="100%"></picture>
+
+<a id="experience"></a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/head-experience-dark.svg">
+  <img alt="Experience" src="assets/head-experience-light.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/timeline-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/timeline-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg">
+  <img alt="Career timeline: Ramwall Group, eccuity, INZBC capstone, AI Detectors Limited" src="assets/timeline-light.svg" width="100%">
+</picture>
+
+<details><summary>Experience as text</summary>
 
 **Digital Systems & AI Coordinator, Ramwall Group** · Auckland · Aug 2026 to present<br>
 AI-enabled workflows and automation for internal business processes, integrations between Microsoft 365, accounting, CRM and reporting tools, and internal AI tools with short user guides.
@@ -54,40 +95,79 @@ Architecture and technical lead for a four-person team: 133 merged PRs across 3 
 **Full-Stack Software Engineering Intern, AI Detectors Limited (AI Sentinels)** · Remote · May to Oct 2026<br>
 Interview IQ (tailored CVs, job-match scoring, AI mock interviews) and the AutoMark marking app, in Java (Spring Boot), Python, React and Next.js, with Stripe subscriptions and AWS (CloudFront, S3, ECS) via Terraform.
 
-## More projects
+</details>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img alt="" src="assets/divider-light.svg" width="100%"></picture>
+
+<a id="more-projects"></a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/head-projects-dark.svg">
+  <img alt="More projects" src="assets/head-projects-light.svg" width="100%">
+</picture>
 
 - [Adversarial Attacks on Transport AI](https://huggingface.co/spaces/BhanuGupta/adversarial-transport-attack): FGSM and PGD from scratch in PyTorch, mapped to MITRE ATLAS.
 - [GenAI Paper Review System](https://github.com/bhanuGupta1/paper-submission-system): peer-review workflow with a provider-agnostic LLM layer and TF-IDF reviewer matching.
 - [Relata](https://github.com/bhanuGupta1/Relata): turns community conversations into human-approved introductions, with injection screening and PII redaction.
 - [Wholesaler Inventory & Order System](https://github.com/bhanuGupta1/wholesaler-app): role-based React and Firebase app, presented at the AIC Careers Expo.
 
-## Tech stack
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img alt="" src="assets/divider-light.svg" width="100%"></picture>
 
-| Area | Tools |
-| --- | --- |
-| Languages | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) |
-| AI and ML | ![Claude API](https://img.shields.io/badge/Claude_API-191919?style=flat-square&logo=anthropic&logoColor=white) ![AWS Bedrock](https://img.shields.io/badge/AWS_Bedrock-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat-square) ![SHAP](https://img.shields.io/badge/SHAP-FF0051?style=flat-square) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black) |
-| LLM security | ![OWASP LLM Top 10](https://img.shields.io/badge/OWASP_LLM_Top_10-000000?style=flat-square&logo=owasp&logoColor=white) ![MITRE ATLAS](https://img.shields.io/badge/MITRE_ATLAS-B91C1C?style=flat-square) ![Adversarial ML](https://img.shields.io/badge/Adversarial_ML-5C6178?style=flat-square) |
-| Backend | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) |
-| Frontend | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) |
-| Testing | ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) ![Cypress](https://img.shields.io/badge/Cypress-17202C?style=flat-square&logo=cypress&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) |
-| Cloud and delivery | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white) |
+<a id="tech-stack"></a>
 
-## Certifications
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/head-stack-dark.svg">
+  <img alt="Tech stack" src="assets/head-stack-light.svg" width="100%">
+</picture>
 
-| Certification | Issuer | Verify |
-| --- | --- | --- |
-| Introduction to Model Context Protocol | Anthropic | [verify](https://verify.skilljar.com/c/cn2w779hhksy) |
-| Building with the Claude API | Anthropic | [verify](https://verify.skilljar.com/c/6yc3eeyjc2d2) |
-| AWS Academy Generative AI Foundations | AWS | [verify](https://credly.com/badges/ae67df1c-57d7-4763-984a-55f188060e03) |
-| AWS Academy Cloud Foundations | AWS | [verify](https://credly.com/badges/82c5c626-8d5c-4e2d-88e2-caaf5cf2f55a) |
-| Postman API Fundamentals Student Expert | Postman | [verify](https://badges.parchment.com/public/assertions/TG0zfonFSV6wMAsO4CxRWQ) |
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stack-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/stack-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img alt="Tech stack grouped into six areas: languages, AI and ML, LLM security, backend, frontend and testing, cloud" src="assets/stack-light.svg" width="100%">
+</picture>
 
-In progress: (ISC)² Certified in Cybersecurity, CompTIA Security+.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img alt="" src="assets/divider-light.svg" width="100%"></picture>
 
-## Activity
+<a id="certifications"></a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/head-certs-dark.svg">
+  <img alt="Certifications" src="assets/head-certs-light.svg" width="100%">
+</picture>
+
+<p>
+<a href="https://verify.skilljar.com/c/cn2w779hhksy"><img alt="Introduction to Model Context Protocol, Anthropic" src="assets/cert-mcp-dark.svg" width="49%"></a>
+<a href="https://verify.skilljar.com/c/6yc3eeyjc2d2"><img alt="Building with the Claude API, Anthropic" src="assets/cert-claude-api-dark.svg" width="49%"></a>
+<a href="https://credly.com/badges/ae67df1c-57d7-4763-984a-55f188060e03"><img alt="AWS Academy Generative AI Foundations" src="assets/cert-aws-genai-dark.svg" width="49%"></a>
+<a href="https://credly.com/badges/82c5c626-8d5c-4e2d-88e2-caaf5cf2f55a"><img alt="AWS Academy Cloud Foundations" src="assets/cert-aws-cloud-dark.svg" width="49%"></a>
+<a href="https://badges.parchment.com/public/assertions/TG0zfonFSV6wMAsO4CxRWQ"><img alt="Postman API Fundamentals Student Expert" src="assets/cert-postman-dark.svg" width="49%"></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cert-isc2-cc-dark.svg"><img alt="(ISC)² Certified in Cybersecurity, in progress" src="assets/cert-isc2-cc-light.svg" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cert-security-plus-dark.svg"><img alt="CompTIA Security+, in progress" src="assets/cert-security-plus-light.svg" width="49%"></picture>
+</p>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img alt="" src="assets/divider-light.svg" width="100%"></picture>
+
+<a id="activity"></a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/head-activity-dark.svg">
+  <img alt="Activity" src="assets/head-activity-light.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/city-dark.svg">
+  <img alt="Isometric city of GitHub contributions over the last year, one tower per day" src="assets/city-light.svg" width="100%">
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/dark.svg">
   <img alt="3D chart of GitHub contributions over the last year" src="profile-3d-contrib/light.svg" width="100%">
 </picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dist/snake-dark.svg">
+  <img alt="Snake eating the GitHub contribution grid" src="dist/snake-light.svg" width="100%">
+</picture>
+
+<a href="#readme-top"><img alt="Built in Auckland, NZ. Back to top" src="assets/footer-dark.svg" width="100%"></a>
