@@ -1,46 +1,66 @@
-"""Builds banner-dark.svg and banner-light.svg. Run: python assets/banner.py"""
-import math
-from pathlib import Path
+"""Builds banner-{dark,light}.svg and banner-mobile-{dark,light}.svg. Run: python assets/banner.py"""
+import json
+from datetime import datetime, timedelta, timezone
 
-W, H = 1200, 320
-OUT = Path(__file__).parent
+from theme import OUT, THEMES, prism, svg
 
-THEMES = {
-    "dark": dict(
-        bg1="#060d24", bg2="#0d2350", glow="#22d3ee", grid="#22d3ee", grid_op=0.07,
-        ink="#f8fafc", sub="#cbd5e1", muted="#94a3b8", accent="#22d3ee",
-        top="#16306a", left="#0c1d47", right="#081534", edge="#22d3ee", label="#a5f3fc",
-        hero_top="#22d3ee", hero_left="#0891b2", hero_right="#0e7490", hero_label="#06283d",
-    ),
-    "light": dict(
-        bg1="#f8fafc", bg2="#e6eef8", glow="#38bdf8", grid="#0f172a", grid_op=0.06,
-        ink="#0f172a", sub="#334155", muted="#64748b", accent="#0369a1",
-        top="#ffffff", left="#dbe5f1", right="#c3d2e4", edge="#0891b2", label="#0f172a",
-        hero_top="#0891b2", hero_left="#0e7490", hero_right="#155e75", hero_label="#ffffff",
-    ),
-}
+STATS = OUT / "stats.json"
+# shortcut: fixed NZDT offset, so the date can be off by an hour outside daylight saving; use zoneinfo if that matters.
+AKL = timezone(timedelta(hours=13))
 
 # (x, y, radius, height, label); y is the base centre on the floor.
-NODES = [
-    (730, 250, 36, 30, "TESTS"),
-    (850, 290, 36, 24, "CLOUD"),
-    (1085, 268, 38, 34, "API"),
-    (1118, 160, 44, 26, "SECURITY"),
-    (790, 140, 34, 22, "DATA"),
-]
-HERO = (955, 222, 56, 30, "AI")
-HERO_LAYERS = 3
-LAYER_GAP = 14
-LINKS = [(0, 5), (1, 5), (2, 5), (3, 5), (4, 5), (0, 1), (3, 2)]
+DESKTOP = dict(
+    w=1200, h=320,
+    nodes=[(725, 252, 40, 30, "TESTS"), (850, 292, 40, 24, "CLOUD"), (1088, 270, 40, 34, "API"),
+           (1112, 158, 54, 26, "SECURITY"), (788, 140, 38, 22, "DATA")],
+    hero=(955, 222, 58, 30, "AI"),
+    links=[(0, 5), (1, 5), (2, 5), (3, 5), (4, 5), (0, 1), (3, 2)],
+)
+MOBILE = dict(
+    w=600, h=560,
+    nodes=[(120, 470, 46, 30, "TESTS"), (245, 520, 46, 24, "CLOUD"), (470, 492, 46, 34, "API"),
+           (480, 372, 62, 26, "SECURITY"), (150, 352, 44, 22, "DATA")],
+    hero=(310, 440, 64, 30, "AI"),
+    links=[(0, 5), (1, 5), (2, 5), (3, 5), (4, 5), (0, 1), (3, 2)],
+    label=16,
+)
+LAYERS, GAP = 3, 14
 
 
-def hexagon(cx, cy, r):
-    return [(cx + r * math.cos(math.radians(a)), cy + r * 0.5 * math.sin(math.radians(a)))
-            for a in range(0, 360, 60)]
+def readout():
+    """Live line from stats.json written by the daily workflow; absent locally until it runs."""
+    if not STATS.exists():
+        return ""
+    s = json.loads(STATS.read_text(encoding="utf-8"))
+    line = f'AKL  ·  {s["contributions_year"]:,} CONTRIBS'
+    if s["last_push"]:
+        # A date, not "N hours ago": the image is only rebuilt once a day.
+        pushed = datetime.fromisoformat(s["last_push"].replace("Z", "+00:00")).astimezone(AKL)
+        line += f"  ·  LAST PUSH {pushed:%d %b}".upper()
+    return line
 
 
-def pts(points):
-    return " ".join(f"{x:.1f},{y:.1f}" for x, y in points)
+def scene(L, t):
+    nodes = L["nodes"] + [L["hero"]]
+    centre = [(n[0], n[1] - n[3] / 2) for n in nodes]
+    paths = [f"M{centre[a][0]:.0f},{centre[a][1]:.0f} L{centre[b][0]:.0f},{centre[b][1]:.0f}" for a, b in L["links"]]
+    links = "".join(f'<path d="{d}"/>' for d in paths)
+    # Packets ride the links toward the AI stack; staggered so they never move in lockstep.
+    packets = "".join(
+        f'<circle r="3.2" class="packet" style="offset-path: path(\'{d}\'); animation-delay: {-i * 0.7:.1f}s"/>'
+        for i, d in enumerate(paths))
+    x, y, r, h, label = L["hero"]
+    stack = [prism((x, y - i * (h + GAP), r, h, label if i == LAYERS - 1 else ""), t, i == LAYERS - 1)
+             for i in range(LAYERS)]
+    parts = []
+    for i, n in sorted(enumerate(nodes), key=lambda p: p[1][1]):
+        if n is L["hero"]:
+            parts.append('<g class="hero">' + "\n".join(stack) + "</g>")
+        else:
+            parts.append(f'<g class="breathe" style="animation-delay: {-i * 1.1:.1f}s">{prism(n, t, label_size=L.get("label"))}</g>')
+    return (f'<g class="pulse" stroke="{t["edge"]}" stroke-width="1.2" stroke-dasharray="3 5" fill="none">{links}</g>'
+            f'<g fill="{t["accent"]}" filter="url(#spark)">{packets}</g>'
+            f'<g filter="url(#lift)">{"".join(parts)}</g>')
 
 
 def prism(node, t, hero=False):
