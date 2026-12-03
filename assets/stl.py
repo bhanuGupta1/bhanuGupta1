@@ -42,11 +42,12 @@ def tower(cx, cy, r, h, sides=8):
 def model(daily):
     weeks = [sum(d["count"] for d in daily[i:i + 7]) for i in range(len(daily) - 364, len(daily), 7)]
     peak = max(max(weeks), 1)
-    out = box(-2, -2, 52 * 3 + 2, 12, .6)
+    # 13 weeks per row, one row per quarter, so the year reads as four city blocks.
+    out = box(-3, -3, 13 * 4 + 4, 4 * 6 + 4, .6)
     for i, c in enumerate(weeks):
         if c:
-            out += box(i * 3, 2, 2.4, 6, 1 + 24 * math.log1p(c) / math.log1p(peak))
-    out += tower(52 * 3 + 10, 5, 1.2, 40)
+            out += box((i % 13) * 4, (i // 13) * 6, 3.2, 4.6, 1 + 30 * math.log1p(c) / math.log1p(peak))
+    out += tower(13 * 4 + 8, 12, 1.4, 55)
     return "solid contributions\n" + "\n".join(out) + "\nendsolid contributions"
 
 
