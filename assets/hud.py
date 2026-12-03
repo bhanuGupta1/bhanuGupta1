@@ -77,3 +77,83 @@ def threat_rows(t, x, y, step, size, wide):
     return "".join(out)
 
 
+LABEL_RADAR = "Threat radar: OWASP LLM Top 10 and MITRE ATLAS techniques, highlighting the ones Bhanu's projects defend against"
+
+
+def radar(t):
+    w, h = 1200, 420
+    body = (panel(w, h, t) + scope(t, 230, 210, 170, 14)
+            + f'<text x="470" y="72" class="sans glitch" font-size="32" font-weight="700" letter-spacing="3" fill="{t["ink"]}">THREAT SURFACE</text>'
+            + f'<text x="470" y="100" class="mono" font-size="16" letter-spacing="1.5" fill="{t["muted"]}">OWASP LLM TOP 10 · MITRE ATLAS · DEFENDED IN CODE</text>'
+            + threat_rows(t, 470, 145, 34, 17, True))
+    return svg(w, h, body, FRAME, LABEL_RADAR, radar_defs(t))
+
+
+def radar_mobile(t):
+    w, h = 600, 660
+    body = (panel(w, h, t)
+            + f'<text x="40" y="58" class="sans glitch" font-size="34" font-weight="700" letter-spacing="3" fill="{t["ink"]}">THREAT SURFACE</text>'
+            + scope(t, 300, 250, 150, 18) + threat_rows(t, 40, 448, 28, 20, False))
+    return svg(w, h, body, FRAME, LABEL_RADAR, radar_defs(t))
+
+
+def race(t):
+    w, h = 1200, 230
+    pw = STATS["playwright"]
+    rec, ci = pw["recorded"], pw["ci"]
+    x0, x1 = 210, 930
+    total = rec["per_browser"] * rec["browsers"]
+    lanes = []
+    for i, name in enumerate(("CHROMIUM", "FIREFOX", "WEBKIT")):
+        y = 88 + i * 44
+        lanes.append(
+            f'<text x="40" y="{y + 6}" class="mono" font-size="18" letter-spacing="1.5" fill="{t["sub"]}">{name}</text>'
+            f'<line x1="{x0}" y1="{y}" x2="{x1}" y2="{y}" stroke="{t["edge"]}" stroke-opacity=".2" stroke-width="2"/>'
+            f'<rect class="laser" style="animation-delay:{i * .25:.2f}s" x="{x0}" y="{y - 3}" width="140" height="6" rx="3" fill="url(#laser)"/>'
+            f'<text x="{x1 + 30}" y="{y + 6}" class="mono" font-size="18" fill="{t["good"]}">✔ {rec["per_browser"]} PASSED</text>')
+    date = datetime.fromisoformat(ci["date"].replace("Z", "+00:00"))
+    body = (panel(w, h, t)
+            + f'<text x="40" y="44" class="mono" font-size="18" letter-spacing="1.5" fill="{t["ink"]}">PLAYWRIGHT · {rec["browsers"]} BROWSERS · {total} PASSED · {rec["total_minutes"]} MIN</text>'
+            + f'<text x="{w - 40}" y="44" text-anchor="end" class="mono" font-size="14" letter-spacing="1.5" fill="{t["muted"]}">LAST RECORDED RUN</text>'
+            + f'<line x1="{x1}" y1="66" x2="{x1}" y2="{88 + 2 * 44 + 20}" stroke="{t["accent"]}" stroke-dasharray="4 4"/>'
+            + "".join(lanes)
+            + f'<text x="40" y="{h - 16}" class="mono" font-size="14" letter-spacing="1" fill="{t["muted"]}">'
+              f'CI · CHROMIUM · PASSED {f"{date:%d %b %Y}".upper()} · {ci["job_seconds"]} S JOB</text>')
+    style = f"""
+  .laser {{ animation: race 3.2s cubic-bezier(.3,.7,.2,1) infinite; }}
+  @keyframes race {{ 0% {{ transform: translateX(0); opacity: 0; }} 8% {{ opacity: 1; }} 70% {{ transform: translateX({x1 - x0 - 140}px); opacity: 1; }} 100% {{ transform: translateX({x1 - x0 - 140}px); opacity: 0; }} }}
+"""
+    defs = bg(t) + (f'<linearGradient id="laser" x1="0" x2="1"><stop offset="0" stop-color="{t["accent"]}" stop-opacity="0"/>'
+                    f'<stop offset="1" stop-color="{t["accent"]}"/></linearGradient>')
+    return svg(w, h, body, style, f"Playwright run: {total} tests passed across Chromium, Firefox and WebKit", defs)
+
+
+WMO = {0: "CLEAR", 1: "MAINLY CLEAR", 2: "PARTLY CLOUDY", 3: "OVERCAST", 45: "FOG", 48: "FOG", 51: "DRIZZLE", 53: "DRIZZLE",
+       55: "DRIZZLE", 61: "RAIN", 63: "RAIN", 65: "HEAVY RAIN", 80: "SHOWERS", 81: "SHOWERS", 82: "HEAVY SHOWERS",
+       95: "THUNDERSTORM"}
+
+
+def harbour(t):
+    w, h = 1200, 120
+    wx = STATS.get("weather")
+    parts = [f'<text x="40" y="48" class="mono" font-size="18" letter-spacing="2" fill="{t["accent"]}">AUCKLAND HARBOUR</text>',
+             f'<text x="40" y="78" class="mono" font-size="14" letter-spacing="1.5" fill="{t["muted"]}">36.85°S · 174.76°E</text>']
+    arc = ""
+    if wx:
+        now = datetime.fromisoformat(wx["time"])
+        rise, sset = datetime.fromisoformat(wx["sunrise"]), datetime.fromisoformat(wx["sunset"])
+        cells = [("AS OF", f"{now:%H:%M}"), ("AIR", f'{wx["temp_c"]:.0f}°C'), ("WIND", f'{wx["wind_kmh"]:.0f} KM/H'),
+                 ("SKY", WMO.get(wx["code"], "—"))]
+        for i, (k, v) in enumerate(cells):
+            x = 330 + i * 165
+            parts.append(f'<text x="{x}" y="46" class="mono" font-size="13" letter-spacing="2" fill="{t["muted"]}">{k}</text>'
+                         f'<text x="{x}" y="76" class="mono" font-size="20" fill="{t["ink"]}">{v}</text>')
+        day = rise <= now <= sset
+        # Fraction across the day arc, or across the night arc for the moon.
+        if day:
+            f = (now - rise) / (sset - rise)
+        else:
+            night = (24 * 3600 - (sset - rise).total_seconds())
+            since = ((now - sset).total_seconds()) % (24 * 3600)
+            f = since / night
+        cx, cy, r = 1070, 84, 52
