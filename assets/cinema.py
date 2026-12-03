@@ -70,3 +70,74 @@ def intercept(t, mode, L):
 {floor}
 {beam}
 {prism((px, py, pr, ph, "PROOFHIRE"), t, hero=True, label_size=s["prism"])}
+{shield}
+{"".join(parts)}
+<g class="redact mono">
+  <rect x="{rx - rw / 2:.0f}" y="{ry - s["redact"] * 1.15:.0f}" width="{rw:.0f}" height="{s["redact"] * 1.6:.0f}" rx="8" fill="{t["bg1"]}" fill-opacity=".6" stroke="{t["accent"]}" stroke-opacity=".6"/>
+  <text x="{rx}" y="{ry}" text-anchor="middle" font-size="{s["redact"]}" font-weight="700" fill="{t["accent"]}">[PII_REDACTED]</text>
+</g>
+<text x="{stx}" y="{sty}" text-anchor="middle" class="mono status" font-size="{s["status"]}" font-weight="700" letter-spacing="1.5" fill="{t["good"]}">● 577 TESTS PASS  ·  BLOCKED</text>'''
+    style = f"""
+  .shield {{ transform-box: fill-box; transform-origin: center; animation: shield {LOOP}s ease-out infinite; }}
+  .spin {{ transform-box: fill-box; transform-origin: center; animation: spin 24s linear infinite; }}
+  .flare {{ transform-box: fill-box; transform-origin: center; animation: flare {LOOP}s ease-out infinite; }}
+  .flash {{ transform-box: fill-box; transform-origin: center; animation: flash {LOOP}s ease-out infinite; }}
+  .beam {{ animation: beam {LOOP}s cubic-bezier(.6,0,.3,1) infinite; }}
+  .label {{ animation: label {LOOP}s linear infinite; }}
+  .redact {{ animation: redact {LOOP}s ease-out infinite; }}
+  .status {{ animation: status {LOOP}s ease-in-out infinite; }}
+  {kf("spin", [("to", "transform: rotate(360deg)")])}
+  {kf("shield", [("0%, 19%", "transform: scale(1)"), ("22%", "transform: scale(1.06)"), ("32%, 100%", "transform: scale(1)")])}
+  {kf("flare", [("0%, 19%", "opacity: 0"), ("21%", "opacity: .45"), ("34%, 100%", "opacity: 0")])}
+  {kf("flash", [("0%, 19%", "opacity: 0; transform: scale(.3)"), ("21%", "opacity: 1; transform: scale(1)"), ("30%, 100%", "opacity: 0; transform: scale(2.4)")])}
+  {kf("beam", [("0%, 4%", f"stroke-dashoffset: {length}; opacity: 1"), ("20%", "stroke-dashoffset: 0; opacity: 1"), ("30%, 100%", "stroke-dashoffset: 0; opacity: 0")])}
+  {kf("label", [("0%, 3%", "opacity: 0"), ("8%, 26%", "opacity: 1"), ("32%, 100%", "opacity: 0")])}
+  {kf("redact", [("0%, 54%", "opacity: 0; transform: translateY(6px)"), ("60%, 94%", "opacity: 1; transform: none"), ("100%", "opacity: 0")])}
+  {kf("status", [("0%, 62%", "opacity: 0"), ("66%, 82%", "opacity: 1"), ("74%, 90%", "opacity: .55"), ("96%", "opacity: 1"), ("100%", "opacity: 0")])}
+  {" ".join(frames)}
+"""
+    glows = (f'<filter id="glowr" filterUnits="userSpaceOnUse" x="0" y="0" width="{w}" height="{h}"><feGaussianBlur stdDeviation="4" result="b"/>'
+             f'<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>'
+             f'<filter id="glowc" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6" result="b"/>'
+             f'<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>')
+    fade = dict(cx="62%", cy="52%", x1=0, y1=0, x2=1, y2=0)
+    return svg(w, h, frame(w, h, t, grid(h, t) + body), style,
+               "Animated scene: a prompt-injection beam hits ProofHire Shield, the personal data is redacted and the tests pass",
+               defs(w, h, t, fade) + glows)
+
+
+def flythrough(t):
+    w, h = DESKTOP["w"], DESKTOP["h"]
+    x, y, r = DESKTOP["hero"][0], DESKTOP["hero"][1] - 50, DESKTOP["hero"][2]
+    rings, frames = [], []
+    for i in range(6):
+        a = 2 + i * 6
+        frames.append(kf(f"r{i}", [
+            (f"0%, {a}%", "transform: scale(.4); opacity: 0"),
+            (f"{a + 4}%", "opacity: .8"),
+            (f"{a + 16}%, 100%", "transform: scale(9); opacity: 0"),
+        ]))
+        rings.append(f'<polygon points="{pts(hexagon(x, y, r))}" fill="none" stroke="{t["accent"]}" stroke-width="1.5" '
+                     f'opacity="0" style="transform-box: fill-box; transform-origin: center; animation: r{i} 12s ease-in infinite"/>')
+    text = f'''<g class="sans title">
+    <text x="62" y="150" font-size="60" font-weight="700" letter-spacing="-1.5" fill="{t["ink"]}">Bhanu Gupta</text>
+    <text x="64" y="196" font-size="25" fill="{t["sub"]}">AI &amp; full-stack engineer who ships <tspan class="serif" font-style="italic" fill="{t["accent"]}">tested</tspan> software.</text>
+  </g>'''
+    style = STYLE + f"""
+  .fly {{ transform-box: view-box; transform-origin: {x}px {y}px; animation: fly 12s cubic-bezier(.16,.8,.24,1) infinite; }}
+  .title {{ animation: title 12s ease-out infinite; }}
+  {kf("fly", [("0%", "transform: scale(7); opacity: 0"), ("6%", "opacity: 1"), ("45%, 95%", "transform: scale(1); opacity: 1"), ("100%", "transform: scale(1); opacity: 0")])}
+  {kf("title", [("0%, 38%", "opacity: 0; transform: translateX(-12px)"), ("52%, 95%", "opacity: 1; transform: none"), ("100%", "opacity: 0")])}
+  {" ".join(frames)}
+"""
+    fade = dict(cx="78%", cy="58%", x1=0, y1=0, x2=1, y2=0)
+    inner = f'<g class="fly">{grid(h, t)}{scene(DESKTOP, t)}</g>{"".join(rings)}{text}'
+    return svg(w, h, frame(w, h, t, inner), style,
+               "Bhanu Gupta: the camera pulls back out of the AI stack to reveal the full network", defs(w, h, t, fade))
+
+
+if __name__ == "__main__":
+    for mode, t in THEMES.items():
+        (OUT / f"intercept-{mode}.svg").write_text(intercept(t, mode, WIDE), encoding="utf-8")
+        (OUT / f"intercept-mobile-{mode}.svg").write_text(intercept(t, mode, TALL), encoding="utf-8")
+        (OUT / f"flythrough-{mode}.svg").write_text(flythrough(t), encoding="utf-8")
