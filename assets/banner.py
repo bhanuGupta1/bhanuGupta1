@@ -63,3 +63,68 @@ def prism(node, t, hero=False):
     out.append("</g>")
     return "\n".join(out)
 
+
+def grid(t):
+    lines, step = [], 44
+    for i in range(-14, 30):
+        x0 = 560 + i * step
+        lines.append(f'<line x1="{x0}" y1="{H}" x2="{x0 + 2 * H}" y2="0"/>')
+        lines.append(f'<line x1="{x0}" y1="0" x2="{x0 + 2 * H}" y2="{H}"/>')
+    return (f'<g stroke="{t["grid"]}" stroke-opacity="{t["grid_op"]}" stroke-width="1" '
+            f'mask="url(#fade)">{"".join(lines)}</g>')
+
+
+def banner(name, t):
+    nodes = NODES + [HERO]
+    links = "".join(
+        f'<line x1="{nodes[a][0]}" y1="{nodes[a][1] - nodes[a][3] / 2:.0f}" '
+        f'x2="{nodes[b][0]}" y2="{nodes[b][1] - nodes[b][3] / 2:.0f}"/>' for a, b in LINKS)
+    # Draw back-to-front so nearer prisms overlap farther ones.
+    x, y, r, h, label = HERO
+    # Lower slabs are drawn first; only the top slab is highlighted and labelled.
+    stack = [prism((x, y - i * (h + LAYER_GAP), r, h, label if i == HERO_LAYERS - 1 else ""), t,
+                   i == HERO_LAYERS - 1) for i in range(HERO_LAYERS)]
+    hero = '<g class="hero">' + "\n".join(stack) + "</g>"
+    scene = "\n".join(hero if n is HERO else prism(n, t) for n in sorted(nodes, key=lambda n: n[1]))
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Bhanu Gupta, AI and full-stack software engineer, Auckland">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{t["bg1"]}"/><stop offset="1" stop-color="{t["bg2"]}"/></linearGradient>
+  <radialGradient id="glow" cx="78%" cy="58%" r="42%"><stop offset="0" stop-color="{t["glow"]}" stop-opacity=".22"/><stop offset="1" stop-color="{t["glow"]}" stop-opacity="0"/></radialGradient>
+  <linearGradient id="fadeg" x1="0" x2="1"><stop offset=".38" stop-color="#fff" stop-opacity="0"/><stop offset=".62" stop-color="#fff"/></linearGradient>
+  <mask id="fade"><rect width="{W}" height="{H}" fill="url(#fadeg)"/></mask>
+  <filter id="lift" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#000" flood-opacity=".35"/></filter>
+  <clipPath id="card"><rect width="{W}" height="{H}" rx="16"/></clipPath>
+</defs>
+<style>
+  .sans {{ font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }}
+  .serif {{ font-family: Georgia, "Times New Roman", serif; }}
+  .mono {{ font-family: ui-monospace, SFMono-Regular, Consolas, Menlo, monospace; }}
+  .hero {{ animation: float 7s ease-in-out infinite; }}
+  .pulse {{ animation: pulse 3.5s ease-in-out infinite; }}
+  @keyframes float {{ 0%,100% {{ transform: translateY(0); }} 50% {{ transform: translateY(-7px); }} }}
+  @keyframes pulse {{ 0%,100% {{ stroke-opacity: .25; }} 50% {{ stroke-opacity: .7; }} }}
+  @media (prefers-reduced-motion: reduce) {{ .hero, .pulse {{ animation: none; }} }}
+</style>
+<g clip-path="url(#card)">
+  <rect width="{W}" height="{H}" fill="url(#bg)"/>
+  <rect width="{W}" height="{H}" fill="url(#glow)"/>
+  {grid(t)}
+  <g class="pulse" stroke="{t["edge"]}" stroke-width="1.2" stroke-dasharray="3 5" fill="none">{links}</g>
+  <g filter="url(#lift)">
+{scene}
+  </g>
+  <g class="sans">
+    <circle cx="66" cy="78" r="3.5" fill="{t["accent"]}"/>
+    <text x="80" y="83" class="mono" font-size="13" letter-spacing="2.2" fill="{t["muted"]}">AUCKLAND, NZ  ·  BIT GRADUATE, DEC 2026</text>
+    <text x="62" y="150" font-size="60" font-weight="700" letter-spacing="-1.5" fill="{t["ink"]}">Bhanu Gupta</text>
+    <text x="64" y="196" font-size="25" fill="{t["sub"]}">AI &amp; full-stack engineer who ships <tspan class="serif" font-style="italic" fill="{t["accent"]}">tested</tspan> software.</text>
+    <text x="64" y="250" class="mono" font-size="13" letter-spacing="1.2" fill="{t["muted"]}">TEST AUTOMATION  ·  APPLIED AI  ·  LLM SECURITY  ·  CLOUD</text>
+  </g>
+</g>
+</svg>
+'''
+    (OUT / f"banner-{name}.svg").write_text(svg, encoding="utf-8")
+
+
+for name, theme in THEMES.items():
+    banner(name, theme)
