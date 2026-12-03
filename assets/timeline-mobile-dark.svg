@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="956" viewBox="0 0 600 956" role="img" aria-label="Career timeline">
+<defs></defs>
+<style>
+  .sans { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+  .serif { font-family: Georgia, "Times New Roman", serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Consolas, Menlo, monospace; }
+
+  .beacon { animation: beacon 2.4s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+  @keyframes beacon { 0% { transform: scale(.6); opacity: .9; } 100% { transform: scale(2.4); opacity: 0; } }
+
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect width="600" height="956" rx="16" fill="#060d24"/>
+<line x1="44" y1="30" x2="44" y2="926" stroke="#22d3ee" stroke-opacity=".45" stroke-width="2"/><circle r="4" fill="#22d3ee"><animateMotion dur="4s" repeatCount="indefinite" path="M44,30 V926"/></circle>
+<g>
+<polygon points="62.0,78.0 53.0,85.8 53.0,75.8 62.0,68.0" fill="#0e7490" stroke="#22d3ee" stroke-opacity=".55" stroke-width="1"/>
+<polygon points="53.0,85.8 35.0,85.8 35.0,75.8 53.0,75.8" fill="#0891b2" stroke="#22d3ee" stroke-opacity=".55" stroke-width="1"/>
+<polygon points="35.0,85.8 26.0,78.0 26.0,68.0 35.0,75.8" fill="#0891b2" stroke="#22d3ee" stroke-opacity=".55" stroke-width="1"/>
+<polygon points="62.0,68.0 53.0,75.8 35.0,75.8 26.0,68.0 35.0,60.2 53.0,60.2" fill="#22d3ee" stroke="#22d3ee" stroke-width="1.2"/>
+</g><circle class="beacon" cx="44" cy="68" r="9" fill="none" stroke="#22d3ee" stroke-width="2"/>
+<text x="84" y="70" class="sans" font-size="24" font-weight="700" fill="#f8fafc">Digital Systems &amp; AI Coordinator</text>
+<text x="84" y="104" class="mono" font-size="22" font-weight="400" fill="#94a3b8">Ramwall Group</text>
+<text x="84" y="136" class="mono" font-size="22" font-weight="400" fill="#94a3b8">Aug 2026 – present</text>
+<text x="84" y="168" class="sans" font-size="22" font-weight="400" fill="#cbd5e1">AI workflows and automation across</text>
+<text x="84" y="200" class="sans" font-size="22" font-weight="400" fill="#cbd5e1">M365, accounting and CRM tools</text>
+<g>
+<polygon points="62.0,274.0 53.0,281.8 53.0,271.8 62.0,264.0" fill="#0e7490" stroke="#22d3ee" stroke-opacity=".55" stroke-width="1"/>
+<polygon points="53.0,281.8 35.0,281.8 35.0,271.8 53.0,271.8" fill="#0891b2" stroke="#22d3ee" stroke-opacity=".55" stroke-width="1"/>
+<polygon points="35.0,281.8 26.0,274.0 26.0,264.0 35.0,271.8" fill="#0891b2" stroke="#22d3ee" stroke-opacity=".55" stroke-width="1"/>
+<polygon points="62.0,264.0 53.0,271.8 35.0,271.8 26.0,264.0 35.0,256.2 53.0,256.2" fill="#22d3ee" stroke="#22d3ee" stroke-width="1.2"/>
+</g><circle class="beacon" cx="44" cy="264" r="9" fill="none" stroke="#22d3ee" stroke-width="2"/>
+<text x="84" y="266" class="sans" font-size="24" font-weight="700" fill="#f8fafc">AI &amp; Full-Stack Software</text>
+<text x="84" y="300" class="sans" font-size="24" font-weight="700" fill="#f8fafc">Engineering Intern</text>
+<text x="84" y="334" class="mono" font-size="22" font-weight="400" fill="#94a3b8">eccuity</text>
+<text x="84" y="366" class="mono" font-size="22" font-weight="400" fill="#94a3b8">Jun 2026 – present</text>
+<text x="84" y="398" class="sans" font-size="22" font-weight="400" fill="#cbd5e1">React, TypeScript, GraphQL and Node on</text>
+<text x="84" y="430" class="sans" font-size="22" font-weight="400" fill="#cbd5e1">a live fintech platform</text>
+<g>
+<polygon points="62.0,504.0 53.0,511.8 53.0,501.8 62.0,494.0" fill="#0e7490" stroke="#22d3ee" stroke-opacity=".55" stroke-width="1"/>
+<polygon points="53.0,511.8 35.0,511.8 35.0,501.8 53.0,501.8" fill="#0891b2" stroke="#22d3ee" stroke-opacity=".55" stroke-width="1"/>
+<polygon points="35.0,511.8 26.0,504.0 26.0,494.0 35.0,501.8" fill="#0891b2" stroke="#22d3ee" stroke-opacity=".55" stroke-width="1"/>
+<polygon points="62.0,494.0 53.0,501.8 35.0,501.8 26.0,494.0 35.0,486.2 53.0,486.2" fill="#22d3ee" stroke="#22d3ee" stroke-width="1.2"/>
+</g><circle class="beacon" cx="44" cy="494" r="9" fill="none" stroke="#22d3ee" stroke-width="2"/>
+<text x="84" y="496" class="sans" font-size="24" font-weight="700" fill="#f8fafc">AI Systems Technical Lead &amp;</text>
+<text x="84" y="530" class="sans" font-size="24" font-weight="700" fill="#f8fafc">Platform Architect</text>
+<text x="84" y="564" class="mono" font-size="22" font-weight="400" fill="#94a3b8">INZBC industry capstone</text>
+<text x="84" y="596" class="mono" font-size="22" font-weight="400" fill="#94a3b8">Jul 2026 – present</text>
+<text x="84" y="628" class="sans" font-size="22" font-weight="400" fill="#cbd5e1">Tech lead: 133 merged PRs, CI/CD,</text>
+<text x="84" y="660" class="sans" font-size="22" font-weight="400" fill="#cbd5e1">Docker, PII redaction</text>
+<g>
+<polygon points="62.0,734.0 53.0,741.8 53.0,731.8 62.0,724.0" fill="#081534" stroke="#22d3ee" stroke-opacity=".55" stroke-width="1"/>
+<polygon points="53.0,741.8 35.0,741.8 35.0,731.8 53.0,731.8" fill="#0c1d47" stroke="#22d3ee" stroke-opacity=".55" stroke-width="1"/>
+<polygon points="35.0,741.8 26.0,734.0 26.0,724.0 35.0,731.8" fill="#0c1d47" stroke="#22d3ee" stroke-opacity=".55" stroke-width="1"/>
+<polygon points="62.0,724.0 53.0,731.8 35.0,731.8 26.0,724.0 35.0,716.2 53.0,716.2" fill="#16306a" stroke="#22d3ee" stroke-width="1.2"/>
+</g>
+<text x="84" y="726" class="sans" font-size="24" font-weight="700" fill="#f8fafc">Full-Stack Software Engineering</text>
+<text x="84" y="760" class="sans" font-size="24" font-weight="700" fill="#f8fafc">Intern</text>
+<text x="84" y="794" class="mono" font-size="22" font-weight="400" fill="#94a3b8">AI Detectors Limited</text>
+<text x="84" y="826" class="mono" font-size="22" font-weight="400" fill="#94a3b8">May – Oct 2026</text>
+<text x="84" y="858" class="sans" font-size="22" font-weight="400" fill="#cbd5e1">Interview IQ and AutoMark: Spring</text>
+<text x="84" y="890" class="sans" font-size="22" font-weight="400" fill="#cbd5e1">Boot, Next.js, AWS, Terraform</text>
+</svg>

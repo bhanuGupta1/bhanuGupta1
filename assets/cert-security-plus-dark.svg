@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="120" viewBox="0 0 380 120" role="img" aria-label="CompTIA Security+, in progress">
+<defs><linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d2350"/><stop offset=".5" stop-color="#16306a"/><stop offset="1" stop-color="#060d24"/></linearGradient><linearGradient id="sheen" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><clipPath id="c"><rect x="1" y="1" width="378" height="118" rx="12"/></clipPath></defs>
+<style>
+  .sans { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+  .serif { font-family: Georgia, "Times New Roman", serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Consolas, Menlo, monospace; }
+
+  .sheen { animation: sheen 7s ease-in-out infinite; }
+  @keyframes sheen { 0%,60% { transform: translateX(-160px); } 100% { transform: translateX(520px); } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<g opacity="0.7"><rect x="1" y="1" width="378" height="118" rx="12" fill="none" stroke="#22d3ee" stroke-opacity=".5" stroke-dasharray="6 6"/><g clip-path="url(#c)"></g><path d="M8 26V8H26" stroke="#22d3ee" stroke-width="2.5" fill="none"/><path d="M354 8H372V26" stroke="#22d3ee" stroke-width="2.5" fill="none"/><path d="M372 94V112H354" stroke="#22d3ee" stroke-width="2.5" fill="none"/><path d="M26 112H8V94" stroke="#22d3ee" stroke-width="2.5" fill="none"/><circle cx="52" cy="60" r="30" fill="#060d24" stroke="#22d3ee" stroke-width="1.5"/><text x="52" y="66" text-anchor="middle" font-size="18" font-weight="700" fill="#22d3ee" class="mono">CT</text><text x="98" y="44" font-size="17" font-weight="600" fill="#f8fafc" class="sans">CompTIA Security+</text><text x="98" y="104" font-size="16" letter-spacing="1.5" fill="#94a3b8" class="mono">IN PROGRESS</text></g>
+</svg>
