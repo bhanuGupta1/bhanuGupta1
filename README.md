@@ -275,6 +275,95 @@ Polite, but the injection still reaches every other tool that reads the file. **
   <img alt="Isometric city of GitHub contributions over the last year, one tower per day" src="assets/city-light.svg" width="100%">
 </picture>
 
+<img alt="A year of contributions played back week by week" src="assets/work/film.webp" width="100%">
+
+<details>
+<summary><b>▸ Spin the 3D model: a year of contributions as an Auckland skyline (drag to rotate)</b></summary>
+
+<!-- stl:start -->
+```stl
+solid contributions
+facet normal 0.000 0.000 1.000
+outer loop
+vertex -2 -2 0.6
+vertex 156 -2 0.6
+vertex 156 10 0.6
+endloop
+endfacet
+facet normal 0.000 0.000 1.000
+outer loop
+vertex -2 -2 0.6
+vertex 156 10 0.6
+vertex -2 10 0.6
+endloop
+endfacet
+facet normal 0.000 -1.000 0.000
+outer loop
+vertex -2 -2 0
+vertex 156 -2 0
+vertex 156 -2 0.6
+endloop
+endfacet
+facet normal 0.000 -1.000 0.000
+outer loop
+vertex -2 -2 0
+vertex 156 -2 0.6
+vertex -2 -2 0.6
+endloop
+endfacet
+facet normal 1.000 0.000 0.000
+outer loop
+vertex 156 -2 0
+vertex 156 10 0
+vertex 156 10 0.6
+endloop
+endfacet
+facet normal 1.000 0.000 0.000
+outer loop
+vertex 156 -2 0
+vertex 156 10 0.6
+vertex 156 -2 0.6
+endloop
+endfacet
+facet normal 0.000 1.000 0.000
+outer loop
+vertex 156 10 0
+vertex -2 10 0
+vertex -2 10 0.6
+endloop
+endfacet
+facet normal 0.000 1.000 0.000
+outer loop
+vertex 156 10 0
+vertex -2 10 0.6
+vertex 156 10 0.6
+endloop
+endfacet
+facet normal -1.000 0.000 0.000
+outer loop
+vertex -2 10 0
+vertex -2 -2 0
+vertex -2 -2 0.6
+endloop
+endfacet
+facet normal -1.000 0.000 0.000
+outer loop
+vertex -2 10 0
+vertex -2 -2 0.6
+vertex -2 10 0.6
+endloop
+endfacet
+facet normal 0.000 0.000 1.000
+outer loop
+vertex 0 2 11.5656
+vertex 2.4 2 11.5656
+vertex 2.4 8 11.5656
+endloop
+endfacet
+facet normal 0.000 0.000 1.000
+outer loop
+vertex 0 2 11.5656
+vertex 2.4 8 11.5656
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/dark.svg">
   <img alt="3D chart of GitHub contributions over the last year" src="profile-3d-contrib/light.svg" width="100%">
