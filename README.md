@@ -3761,4 +3761,9 @@ endsolid contributions
   <img alt="Snake eating the GitHub contribution grid" src="dist/snake-light.svg" width="100%">
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/skies-dark.svg">
+  <img alt="Auckland skyline with the Sky Tower, by day and by night" src="assets/skies-light.svg" width="100%">
+</picture>
+
 <a href="#readme-top"><img alt="Built in Auckland, NZ. Back to top" src="assets/footer-dark.svg" width="100%"></a>
