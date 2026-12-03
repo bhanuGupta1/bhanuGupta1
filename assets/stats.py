@@ -3,6 +3,7 @@ import json
 import os
 import urllib.request
 from collections import Counter
+from datetime import datetime
 from pathlib import Path
 
 QUERY = """
@@ -50,6 +51,45 @@ def summarise(user):
     }
 
 
+def get(url, token=None):
+    headers = {"Authorization": f"bearer {token}"} if token else {}
+    with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=30) as resp:
+        return json.load(resp)
+
+
+def playwright(login, token):
+    """Latest successful CI run; CI only runs Chromium, the three-browser figures are the documented local run."""
+    base = f"https://api.github.com/repos/{login}/qa-portfolio-bhanu/actions"
+    runs = get(f"{base}/workflows/playwright.yml/runs?status=success&per_page=1", token)["workflow_runs"]
+    if not runs:
+        raise SystemExit("no successful playwright run")
+    job = get(f"{base}/runs/{runs[0]['id']}/jobs", token)["jobs"][0]
+    start, end = (datetime.fromisoformat(job[k].replace("Z", "+00:00")) for k in ("started_at", "completed_at"))
+    return {
+        "ci": {"browser": "chromium", "date": runs[0]["created_at"], "job_seconds": int((end - start).total_seconds()),
+               "url": runs[0]["html_url"]},
+        "recorded": {"per_browser": 29, "browsers": 3, "total_minutes": 1.2},
+    }
+
+
+def weather():
+    # Decorative: a failed fetch drops the readings instead of failing the profile build.
+    url = ("https://api.open-meteo.com/v1/forecast?latitude=-36.85&longitude=174.76&timezone=Pacific%2FAuckland"
+           "&current=temperature_2m,wind_speed_10m,weather_code,is_day&daily=sunrise,sunset&forecast_days=1")
+    try:
+        w = get(url)
+    except OSError as err:
+        print(f"weather skipped: {err}")
+        return None
+    c = w["current"]
+    return {"time": c["time"], "temp_c": c["temperature_2m"], "wind_kmh": c["wind_speed_10m"],
+            "code": c["weather_code"], "is_day": c["is_day"],
+            "sunrise": w["daily"]["sunrise"][0], "sunset": w["daily"]["sunset"][0]}
+
+
 if __name__ == "__main__":
-    stats = summarise(fetch(os.environ.get("PROFILE_USER") or "bhanuGupta1", os.environ["GITHUB_TOKEN"]))
+    login, token = os.environ.get("PROFILE_USER") or "bhanuGupta1", os.environ["GITHUB_TOKEN"]
+    stats = summarise(fetch(login, token))
+    stats["playwright"] = playwright(login, token)
+    stats["weather"] = weather()
     (Path(__file__).parent / "stats.json").write_text(json.dumps(stats, indent=1), encoding="utf-8")
