@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="Built in Auckland, NZ. Back to top">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#060d24"/><stop offset="1" stop-color="#0d2350"/></linearGradient>
+<radialGradient id="glow" cx="50%" cy="0.43" r="45%"><stop offset="0" stop-color="#22d3ee" stop-opacity=".35"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+<linearGradient id="scan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset="1" stop-color="#22d3ee" stop-opacity=".18"/></linearGradient>
+<clipPath id="card"><rect width="1200" height="150" rx="16"/></clipPath></defs>
+<style>
+  .sans { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+  .serif { font-family: Georgia, "Times New Roman", serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Consolas, Menlo, monospace; }
+
+  .scan { animation: scan 5s linear infinite; }
+  @keyframes scan { 0% { transform: translateY(-18px); opacity: 0; } 15% { opacity: 1; } 100% { transform: translateY(86px); opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<g clip-path="url(#card)">
+  <rect width="1200" height="150" fill="url(#bg)"/>
+  <rect width="1200" height="150" fill="url(#glow)"/>
+  <g stroke="#22d3ee" stroke-opacity="0.18" stroke-width="1"><line x1="600" y1="64" x2="-1080" y2="150"/><line x1="600" y1="64" x2="-940" y2="150"/><line x1="600" y1="64" x2="-800" y2="150"/><line x1="600" y1="64" x2="-660" y2="150"/><line x1="600" y1="64" x2="-520" y2="150"/><line x1="600" y1="64" x2="-380" y2="150"/><line x1="600" y1="64" x2="-240" y2="150"/><line x1="600" y1="64" x2="-100" y2="150"/><line x1="600" y1="64" x2="40" y2="150"/><line x1="600" y1="64" x2="180" y2="150"/><line x1="600" y1="64" x2="320" y2="150"/><line x1="600" y1="64" x2="460" y2="150"/><line x1="600" y1="64" x2="600" y2="150"/><line x1="600" y1="64" x2="740" y2="150"/><line x1="600" y1="64" x2="880" y2="150"/><line x1="600" y1="64" x2="1020" y2="150"/><line x1="600" y1="64" x2="1160" y2="150"/><line x1="600" y1="64" x2="1300" y2="150"/><line x1="600" y1="64" x2="1440" y2="150"/><line x1="600" y1="64" x2="1580" y2="150"/><line x1="600" y1="64" x2="1720" y2="150"/><line x1="600" y1="64" x2="1860" y2="150"/><line x1="600" y1="64" x2="2000" y2="150"/><line x1="600" y1="64" x2="2140" y2="150"/><line x1="600" y1="64" x2="2280" y2="150"/><line x1="0" y1="65.8" x2="1200" y2="65.8"/><line x1="0" y1="71.0" x2="1200" y2="71.0"/><line x1="0" y1="79.8" x2="1200" y2="79.8"/><line x1="0" y1="92.1" x2="1200" y2="92.1"/><line x1="0" y1="107.9" x2="1200" y2="107.9"/><line x1="0" y1="127.2" x2="1200" y2="127.2"/><line x1="0" y1="150.0" x2="1200" y2="150.0"/></g>
+  <line x1="0" y1="64" x2="1200" y2="64" stroke="#22d3ee" stroke-opacity=".6"/>
+  <rect class="scan" y="64" width="1200" height="18" fill="url(#scan)"/>
+  <text x="600" y="44" text-anchor="middle" class="mono" font-size="26" font-weight="700" letter-spacing="3" fill="#f8fafc">BUILT IN AUCKLAND, NZ  <tspan fill="#22d3ee">·</tspan>  BACK TO TOP ↑</text>
+</g>
+</svg>

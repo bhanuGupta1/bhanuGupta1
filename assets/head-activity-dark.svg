@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="56" viewBox="0 0 1200 56" role="img" aria-label="Activity">
+<defs><linearGradient id="taper" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient></defs>
+<style>
+  .sans { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+  .serif { font-family: Georgia, "Times New Roman", serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Consolas, Menlo, monospace; }
+
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<g>
+<polygon points="35.0,38.0 28.5,43.6 28.5,34.6 35.0,29.0" fill="#0e7490" stroke="#22d3ee" stroke-opacity=".55" stroke-width="1"/>
+<polygon points="28.5,43.6 15.5,43.6 15.5,34.6 28.5,34.6" fill="#0891b2" stroke="#22d3ee" stroke-opacity=".55" stroke-width="1"/>
+<polygon points="15.5,43.6 9.0,38.0 9.0,29.0 15.5,34.6" fill="#0891b2" stroke="#22d3ee" stroke-opacity=".55" stroke-width="1"/>
+<polygon points="35.0,29.0 28.5,34.6 15.5,34.6 9.0,29.0 15.5,23.4 28.5,23.4" fill="#22d3ee" stroke="#22d3ee" stroke-width="1.2"/>
+</g>
+<text x="48" y="40" class="mono" font-size="18" font-weight="700" letter-spacing="1.5" fill="#22d3ee">06 //</text>
+<text x="120" y="41" class="sans" font-size="34" font-weight="700" letter-spacing="-.3" fill="#f8fafc">ACTIVITY</text>
+<polygon points="333,28 1190,30 1190,31 333,34" fill="url(#taper)"/>
+</svg>
