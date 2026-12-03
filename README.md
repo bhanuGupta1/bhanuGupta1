@@ -3582,79 +3582,79 @@ endloop
 endfacet
 facet normal -0.924 -0.383 0.000
 outer loop
-vertex 165.58 5 32
-vertex 165.703 4.70302 40
-vertex 165.58 5 40
+vertex 59.51 12 44
+vertex 59.6535 11.6535 55
+vertex 59.51 12 55
 endloop
 endfacet
 facet normal 0.000 0.000 1.000
 outer loop
-vertex 166 5 40
-vertex 165.58 5 40
-vertex 165.703 4.70302 40
+vertex 60 12 55
+vertex 59.51 12 55
+vertex 59.6535 11.6535 55
 endloop
 endfacet
 facet normal -0.383 -0.924 0.000
 outer loop
-vertex 165.703 4.70302 32
-vertex 166 4.58 32
-vertex 166 4.58 40
+vertex 59.6535 11.6535 44
+vertex 60 11.51 44
+vertex 60 11.51 55
 endloop
 endfacet
 facet normal -0.383 -0.924 0.000
 outer loop
-vertex 165.703 4.70302 32
-vertex 166 4.58 40
-vertex 165.703 4.70302 40
+vertex 59.6535 11.6535 44
+vertex 60 11.51 55
+vertex 59.6535 11.6535 55
 endloop
 endfacet
 facet normal 0.000 0.000 1.000
 outer loop
-vertex 166 5 40
-vertex 165.703 4.70302 40
-vertex 166 4.58 40
+vertex 60 12 55
+vertex 59.6535 11.6535 55
+vertex 60 11.51 55
 endloop
 endfacet
 facet normal 0.383 -0.924 0.000
 outer loop
-vertex 166 4.58 32
-vertex 166.297 4.70302 32
-vertex 166.297 4.70302 40
+vertex 60 11.51 44
+vertex 60.3465 11.6535 44
+vertex 60.3465 11.6535 55
 endloop
 endfacet
 facet normal 0.383 -0.924 0.000
 outer loop
-vertex 166 4.58 32
-vertex 166.297 4.70302 40
-vertex 166 4.58 40
+vertex 60 11.51 44
+vertex 60.3465 11.6535 55
+vertex 60 11.51 55
 endloop
 endfacet
 facet normal 0.000 0.000 1.000
 outer loop
-vertex 166 5 40
-vertex 166 4.58 40
-vertex 166.297 4.70302 40
+vertex 60 12 55
+vertex 60 11.51 55
+vertex 60.3465 11.6535 55
 endloop
 endfacet
 facet normal 0.924 -0.383 0.000
 outer loop
-vertex 166.297 4.70302 32
-vertex 166.42 5 32
-vertex 166.42 5 40
+vertex 60.3465 11.6535 44
+vertex 60.49 12 44
+vertex 60.49 12 55
 endloop
 endfacet
 facet normal 0.924 -0.383 0.000
 outer loop
-vertex 166.297 4.70302 32
-vertex 166.42 5 40
-vertex 166.297 4.70302 40
+vertex 60.3465 11.6535 44
+vertex 60.49 12 55
+vertex 60.3465 11.6535 55
 endloop
 endfacet
 facet normal -0.000 0.000 1.000
 outer loop
-vertex 166 5 40
-vertex 166.297 4.70302 40
-vertex 166.42 5 40
+vertex 60 12 55
+vertex 60.3465 11.6535 55
+vertex 60.49 12 55
 endloop
 endfacet
 endsolid contributions
