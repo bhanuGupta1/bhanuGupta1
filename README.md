@@ -3662,6 +3662,95 @@ outer loop
 vertex 166 5 40
 vertex 165.58 5 40
 vertex 165.703 4.70302 40
+endloop
+endfacet
+facet normal -0.383 -0.924 0.000
+outer loop
+vertex 165.703 4.70302 32
+vertex 166 4.58 32
+vertex 166 4.58 40
+endloop
+endfacet
+facet normal -0.383 -0.924 0.000
+outer loop
+vertex 165.703 4.70302 32
+vertex 166 4.58 40
+vertex 165.703 4.70302 40
+endloop
+endfacet
+facet normal 0.000 0.000 1.000
+outer loop
+vertex 166 5 40
+vertex 165.703 4.70302 40
+vertex 166 4.58 40
+endloop
+endfacet
+facet normal 0.383 -0.924 0.000
+outer loop
+vertex 166 4.58 32
+vertex 166.297 4.70302 32
+vertex 166.297 4.70302 40
+endloop
+endfacet
+facet normal 0.383 -0.924 0.000
+outer loop
+vertex 166 4.58 32
+vertex 166.297 4.70302 40
+vertex 166 4.58 40
+endloop
+endfacet
+facet normal 0.000 0.000 1.000
+outer loop
+vertex 166 5 40
+vertex 166 4.58 40
+vertex 166.297 4.70302 40
+endloop
+endfacet
+facet normal 0.924 -0.383 0.000
+outer loop
+vertex 166.297 4.70302 32
+vertex 166.42 5 32
+vertex 166.42 5 40
+endloop
+endfacet
+facet normal 0.924 -0.383 0.000
+outer loop
+vertex 166.297 4.70302 32
+vertex 166.42 5 40
+vertex 166.297 4.70302 40
+endloop
+endfacet
+facet normal -0.000 0.000 1.000
+outer loop
+vertex 166 5 40
+vertex 166.297 4.70302 40
+vertex 166.42 5 40
+endloop
+endfacet
+endsolid contributions
+```
+<!-- stl:end -->
+
+</details>
+
+<details>
+<summary><b>▸ Map: where the work happens in Auckland</b></summary>
+
+```geojson
+{
+  "type": "FeatureCollection",
+  "features": [
+    {"type": "Feature", "geometry": {"type": "Point", "coordinates": [174.7633, -36.8545]}, "properties": {"name": "Otago Polytechnic Auckland", "detail": "Bachelor of IT, Top Student Award", "marker-color": "#0891b2"}},
+    {"type": "Feature", "geometry": {"type": "Point", "coordinates": [174.8740, -36.9330]}, "properties": {"name": "Ramwall Group, Highbrook", "detail": "Digital Systems & AI Coordinator", "marker-color": "#0891b2"}},
+    {"type": "Feature", "geometry": {"type": "Point", "coordinates": [174.8630, -36.9745]}, "properties": {"name": "The Pavilion, Papatoetoe", "detail": "Pre-launch website and booking system", "marker-color": "#22d3ee"}},
+    {"type": "Feature", "geometry": {"type": "Point", "coordinates": [174.9010, -37.2010]}, "properties": {"name": "Notre Dame Living, Pukekohe", "detail": "Website and accessibility page", "marker-color": "#22d3ee"}},
+    {"type": "Feature", "geometry": {"type": "Point", "coordinates": [174.7676, -36.8442]}, "properties": {"name": "Britomart transport hub", "detail": "AT Delay Prophet: live GTFS-RT bus delay prediction", "marker-color": "#0e7490"}}
+  ]
+}
+```
+
+</details>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/dark.svg">
   <img alt="3D chart of GitHub contributions over the last year" src="profile-3d-contrib/light.svg" width="100%">
