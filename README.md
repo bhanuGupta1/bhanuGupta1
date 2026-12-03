@@ -9,7 +9,7 @@
 
 I build AI products end to end, from the API and data pipeline to the UI, the test suite and the deploy, and I test them the way an attacker would. Bachelor of IT, Otago Polytechnic Auckland, December 2026 (Top Student Award, A+ in 12 of 16 papers).
 
-<p><a href="mailto:bhanugupta2001@gmail.com"><img alt="Email" src="assets/pill-email-dark.svg" height="36"></a> <a href="https://linkedin.com/in/bhanubengupta"><img alt="LinkedIn" src="assets/pill-linkedin-dark.svg" height="36"></a> <a href="https://medium.com/@bhanugupta1"><img alt="Medium" src="assets/pill-medium-dark.svg" height="36"></a> <a href="https://profile.hackthebox.com/profile/019d15b5-69d8-7364-9318-8331d7e0f07e"><img alt="Hack The Box" src="assets/pill-hackthebox-dark.svg" height="36"></a></p>
+<p><a href="mailto:bhanugupta2001@gmail.com"><img alt="Email" src="assets/pill-email-dark.svg" height="36"></a> <a href="https://linkedin.com/in/bhanubengupta"><img alt="LinkedIn" src="assets/pill-linkedin-dark.svg" height="36"></a> <a href="https://medium.com/@bhanugupta1"><img alt="Medium" src="assets/pill-medium-dark.svg" height="36"></a> <a href="https://profile.hackthebox.com/profile/019d15b5-69d8-7364-9318-8331d7e0f07e"><img alt="Hack The Box" src="assets/pill-hackthebox-dark.svg" height="36"></a> <a href="assets/Bhanu-Gupta-CV.pdf"><img alt="CV" src="assets/pill-cv-dark.svg" height="36"></a></p>
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/terminal-mobile-dark.svg">
@@ -39,7 +39,7 @@ I build AI products end to end, from the API and data pipeline to the UI, the te
 <td width="50%" valign="top">
 <a href="https://proofhire-shield.pages.dev"><img src="assets/work/proofhire.webp" alt="ProofHire Shield CV scanner"></a>
 <h3>ProofHire Shield</h3>
-<p>B2B SaaS that scans candidate CVs for hidden prompt injection, personal-data leaks and AI-generated text before they reach AI hiring tools. 385 automated tests, Stripe billing, Clerk auth, rate limiting.</p>
+<p>B2B SaaS that scans candidate CVs for hidden prompt injection, personal-data leaks and AI-generated text before they reach AI hiring tools. 577 automated tests, Stripe billing, Clerk auth, rate limiting.</p>
 <p><b>Python · FastAPI · React · Stripe · Neon Postgres</b><br><a href="https://proofhire-shield.pages.dev">Live site</a> · <a href="https://github.com/bhanuGupta1/Proofhire-shield">code</a></p>
 </td>
 <td width="50%" valign="top">
@@ -84,13 +84,13 @@ I build AI products end to end, from the API and data pipeline to the UI, the te
 <details><summary>Experience as text</summary>
 
 **Digital Systems & AI Coordinator, Ramwall Group** · Auckland · Aug 2026 to present<br>
-AI-enabled workflows and automation for internal business processes, integrations between Microsoft 365, accounting, CRM and reporting tools, and internal AI tools with short user guides.
+AI tools staff use daily, automated reporting across Microsoft 365 and Xero, the company CRM on EspoCRM, an event booking system, and the websites for [The Pavilion](https://thepavilionnz.co.nz) and [Notre Dame Living](https://notredameliving.co.nz).
 
-**AI & Full-Stack Software Engineering Intern, eccuity** · Auckland · Jun 2026 to present<br>
-Production code on a live fintech investing and trading platform: React and TypeScript on the front end, GraphQL and Node on the back end, in an Nx monorepo. I also test the platform's AI assistant for security and robustness.
+**Test Automation & Full-Stack Software Engineering Intern, eccuity** · Auckland · Jun 2026 to present<br>
+Building the Playwright end-to-end suite for a live fintech investing and trading platform, and shipping features across its React, TypeScript, GraphQL and Node Nx monorepo. I also test the platform's AI assistant for security and robustness.
 
 **AI Systems Technical Lead & Platform Architect, India New Zealand Business Council** · Industry capstone · Jul 2026 to present<br>
-Architecture and technical lead for a four-person team: 133 merged PRs across 3 repos, GitHub Actions CI/CD and Docker, append-only decision records, fail-closed validation and PII redaction.
+Architecture and technical lead: 209 merged PRs across 3 repos, GitHub Actions CI/CD and Docker, an audited AI agent with signed human decisions and replay, accessibility checks and the go-live handover.
 
 **Full-Stack Software Engineering Intern, AI Detectors Limited (AI Sentinels)** · Remote · May to Oct 2026<br>
 Interview IQ (tailored CVs, job-match scoring, AI mock interviews) and the AutoMark marking app, in Java (Spring Boot), Python, React and Next.js, with Stripe subscriptions and AWS (CloudFront, S3, ECS) via Terraform.
