@@ -76,45 +76,18 @@ Interview IQ (tailored CVs, job-match scoring, AI mock interviews) and the AutoM
 ## Certifications
 
 | Certification | Issuer | Verify |
-|--------------|--------|--------|
-| Introduction to MCP (Model Context Protocol) | Anthropic | [verify](https://verify.skilljar.com/c/cn2w779hhksy) |
+| --- | --- | --- |
+| Introduction to Model Context Protocol | Anthropic | [verify](https://verify.skilljar.com/c/cn2w779hhksy) |
 | Building with the Claude API | Anthropic | [verify](https://verify.skilljar.com/c/6yc3eeyjc2d2) |
 | AWS Academy Generative AI Foundations | AWS | [verify](https://credly.com/badges/ae67df1c-57d7-4763-984a-55f188060e03) |
 | AWS Academy Cloud Foundations | AWS | [verify](https://credly.com/badges/82c5c626-8d5c-4e2d-88e2-caaf5cf2f55a) |
-| Postman API Fundamentals — Student Expert | Postman | [verify](https://badges.parchment.com/public/assertions/TG0zfonFSV6wMAsO4CxRWQ) |
+| Postman API Fundamentals Student Expert | Postman | [verify](https://badges.parchment.com/public/assertions/TG0zfonFSV6wMAsO4CxRWQ) |
 
-> **In Progress:** (ISC)² Certified in Cybersecurity · CompTIA Security+
+In progress: (ISC)² Certified in Cybersecurity, CompTIA Security+.
 
----
+## Activity
 
-## GitHub Stats
-
-<div align="center">
-
-[![Bhanu's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=bhanuGupta1&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00D9FF&line=00D9FF&point=ffffff&area=true&area_color=00D9FF)](https://github.com/bhanuGupta1)
-
-</div>
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bhanuGupta1&theme=tokyonight" alt="Bhanu's GitHub Summary" width="100%"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bhanuGupta1&theme=tokyonight" alt="Repos Per Language" width="32%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=bhanuGupta1&theme=tokyonight" alt="Most Commit Language" width="32%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bhanuGupta1&theme=tokyonight" alt="Stats" width="32%"/>
-
-</div>
-
----
-
-<div align="center">
-
-**Open to roles in:** AI Full-Stack Engineering · AI Platform & Cloud Engineering · AI/LLM Security · AI/ML Testing · Red Teaming LLMs
-
-<img src="https://raw.githubusercontent.com/bhanuGupta1/bhanuGupta1/main/assets/footer.svg" width="100%"/>
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/dark.svg">
+  <img alt="3D chart of GitHub contributions over the last year" src="profile-3d-contrib/light.svg" width="100%">
+</picture>
