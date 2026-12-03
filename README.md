@@ -120,19 +120,54 @@ Interview IQ (tailored CVs, job-match scoring, AI mock interviews) and the AutoM
   <img alt="Tech stack" src="assets/head-stack-light.svg" width="100%">
 </picture>
 
-| Certification | Issuer | Verify |
-| --- | --- | --- |
-| Introduction to Model Context Protocol | Anthropic | [verify](https://verify.skilljar.com/c/cn2w779hhksy) |
-| Building with the Claude API | Anthropic | [verify](https://verify.skilljar.com/c/6yc3eeyjc2d2) |
-| AWS Academy Generative AI Foundations | AWS | [verify](https://credly.com/badges/ae67df1c-57d7-4763-984a-55f188060e03) |
-| AWS Academy Cloud Foundations | AWS | [verify](https://credly.com/badges/82c5c626-8d5c-4e2d-88e2-caaf5cf2f55a) |
-| Postman API Fundamentals Student Expert | Postman | [verify](https://badges.parchment.com/public/assertions/TG0zfonFSV6wMAsO4CxRWQ) |
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stack-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/stack-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img alt="Tech stack grouped into six areas: languages, AI and ML, LLM security, backend, frontend and testing, cloud" src="assets/stack-light.svg" width="100%">
+</picture>
 
-In progress: (ISC)² Certified in Cybersecurity, CompTIA Security+.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img alt="" src="assets/divider-light.svg" width="100%"></picture>
 
-## Activity
+<a id="certifications"></a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/head-certs-dark.svg">
+  <img alt="Certifications" src="assets/head-certs-light.svg" width="100%">
+</picture>
+
+<p>
+<a href="https://verify.skilljar.com/c/cn2w779hhksy"><img alt="Introduction to Model Context Protocol, Anthropic" src="assets/cert-mcp-dark.svg" width="49%"></a>
+<a href="https://verify.skilljar.com/c/6yc3eeyjc2d2"><img alt="Building with the Claude API, Anthropic" src="assets/cert-claude-api-dark.svg" width="49%"></a>
+<a href="https://credly.com/badges/ae67df1c-57d7-4763-984a-55f188060e03"><img alt="AWS Academy Generative AI Foundations" src="assets/cert-aws-genai-dark.svg" width="49%"></a>
+<a href="https://credly.com/badges/82c5c626-8d5c-4e2d-88e2-caaf5cf2f55a"><img alt="AWS Academy Cloud Foundations" src="assets/cert-aws-cloud-dark.svg" width="49%"></a>
+<a href="https://badges.parchment.com/public/assertions/TG0zfonFSV6wMAsO4CxRWQ"><img alt="Postman API Fundamentals Student Expert" src="assets/cert-postman-dark.svg" width="49%"></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cert-isc2-cc-dark.svg"><img alt="(ISC)² Certified in Cybersecurity, in progress" src="assets/cert-isc2-cc-light.svg" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cert-security-plus-dark.svg"><img alt="CompTIA Security+, in progress" src="assets/cert-security-plus-light.svg" width="49%"></picture>
+</p>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img alt="" src="assets/divider-light.svg" width="100%"></picture>
+
+<a id="activity"></a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/head-activity-dark.svg">
+  <img alt="Activity" src="assets/head-activity-light.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/city-dark.svg">
+  <img alt="Isometric city of GitHub contributions over the last year, one tower per day" src="assets/city-light.svg" width="100%">
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/dark.svg">
   <img alt="3D chart of GitHub contributions over the last year" src="profile-3d-contrib/light.svg" width="100%">
 </picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dist/snake-dark.svg">
+  <img alt="Snake eating the GitHub contribution grid" src="dist/snake-light.svg" width="100%">
+</picture>
+
+<a href="#readme-top"><img alt="Built in Auckland, NZ. Back to top" src="assets/footer-dark.svg" width="100%"></a>
