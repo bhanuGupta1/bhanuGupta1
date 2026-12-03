@@ -102,12 +102,35 @@ def compose(win, quad, label):
     shadow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     ImageDraw.Draw(shadow).polygon([(x + 18, y + 26) for x, y in quad], fill=(0, 0, 0, 150))
     base.alpha_composite(shadow.filter(ImageFilter.GaussianBlur(22)))
-    base.alpha_composite(tilted)
-    base.convert("RGB").save(dest, optimize=True)
+    base.alpha_composite(tilt(win, quad))
+    pill(base, label)
+    return base
+
+
+def card(shots, files, label, dest):
+    wins = [window(shots / f) for f in files]
+    quad = place(wins[0])
+    states = [compose(win, quad, label) for win in wins]
+    frames, durations = [], []
+    for i, s in enumerate(states):
+        if i:
+            for k in range(1, FADE + 1):
+                frames.append(Image.blend(states[i - 1], s, k / (FADE + 1)))
+                durations.append(60)
+        last = i == len(states) - 1
+        frames.append(s)
+        durations.append(RESULT_HOLD if last else HOLD)
+    for k in range(SHEEN):
+        f = states[-1].copy()
+        f.alpha_composite(sheen(quad, k / (SHEEN - 1)))
+        frames.append(f)
+        durations.append(55)
+    frames = [f.convert("RGB") for f in frames]
+    frames[0].save(dest, save_all=True, append_images=frames[1:], duration=durations, loop=0, quality=82, method=6)
 
 
 if __name__ == "__main__":
     shots = Path(sys.argv[1])
     OUT.mkdir(exist_ok=True)
-    for name, file in CARDS.items():
-        card(shots / file, OUT / f"{name}.png")
+    for name, (files, label) in CARDS.items():
+        card(shots, files, label, OUT / f"{name}.webp")
