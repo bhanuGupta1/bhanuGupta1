@@ -157,3 +157,82 @@ def harbour(t):
             since = ((now - sset).total_seconds()) % (24 * 3600)
             f = since / night
         cx, cy, r = 1070, 84, 52
+        bx, by = cx - r * math.cos(math.pi * f), cy - r * math.sin(math.pi * f) * .9
+        body_colour = "#fbbf24" if day else t["sub"]
+        arc = (f'<path d="M{cx - r},{cy} A{r},{r * .9} 0 0 1 {cx + r},{cy}" fill="none" stroke="{t["edge"]}" stroke-opacity=".35" stroke-dasharray="3 5"/>'
+               f'<circle cx="{bx:.1f}" cy="{by:.1f}" r="8" fill="{body_colour}"/>'
+               f'<text x="{cx}" y="26" text-anchor="middle" class="mono" font-size="12" letter-spacing="1" fill="{t["muted"]}">'
+               f'{"SUNSET" if day else "SUNRISE"} {(sset if day else rise):%H:%M}</text>')
+    wave = "M0,0 " + " ".join(f"q20,-8 40,0 q20,8 40,0" for _ in range(40))
+    parts.append(f'<g transform="translate(0,104)"><path class="wave" d="{wave}" fill="none" stroke="{t["accent"]}" stroke-opacity=".5" stroke-width="2"/></g>')
+    style = """
+  .wave { animation: drift 6s linear infinite; }
+  @keyframes drift { to { transform: translateX(-80px); } }
+"""
+    return svg(w, h, panel(w, h, t) + "".join(parts) + arc, style,
+               "Auckland harbour instrument strip with local time and weather", bg(t))
+
+
+FLIGHTS = [
+    ("PH-577", "PROOFHIRE SHIELD", "LIVE"), ("PI-055", "PROMPT DEFENCE", "LIVE"), ("AT-866", "AT DELAY PROPHET", "LIVE"),
+    ("QA-087", "QA AUTOMATION", "ON TIME"), ("RW-026", "RAMWALL CRM", "LIVE"), ("EC-043", "ECCUITY E2E", "BOARDING"),
+    ("IZ-209", "INZBC PLATFORM", "LANDED"),
+]
+FLAP = """
+  .flap { transform-box: fill-box; transform-origin: center; animation: flap 7s ease-in-out infinite; }
+  @keyframes flap { 0% { transform: scaleY(0); } 6%, 92% { transform: scaleY(1); } 100% { transform: scaleY(1); } }
+"""
+
+
+def tiles(t, x, y, text, size, colour, delay):
+    cw, ch = size * 1.1, size * 1.5
+    out = []
+    for i, c in enumerate(text):
+        cx = x + i * (cw + 2)
+        out.append(f'<g class="flap" style="animation-delay:{delay + i * .03:.2f}s">'
+                   f'<rect x="{cx:.1f}" y="{y - ch * .78:.1f}" width="{cw:.1f}" height="{ch:.1f}" rx="2" fill="{t["bg1"]}" stroke="{t["edge"]}" stroke-opacity=".18"/>'
+                   f'<line x1="{cx:.1f}" y1="{y - ch * .78 + ch / 2:.1f}" x2="{cx + cw:.1f}" y2="{y - ch * .78 + ch / 2:.1f}" stroke="{t["bg2"]}" stroke-width="1"/>'
+                   + (f'<text x="{cx + cw / 2:.1f}" y="{y:.1f}" text-anchor="middle" class="mono" font-size="{size}" font-weight="700" fill="{colour}">{escape(c)}</text>' if c != " " else "")
+                   + "</g>")
+    return "".join(out)
+
+
+def status_colour(t, s):
+    return t["accent"] if s == "BOARDING" else t["good"]
+
+
+LABEL_DEP = "Departures board listing Bhanu's projects and their status"
+
+
+def departures(t):
+    w, h = 1200, 340
+    out = [panel(w, h, t),
+           f'<text x="40" y="46" class="mono" font-size="16" letter-spacing="3" fill="{t["muted"]}">FLIGHT</text>',
+           f'<text x="220" y="46" class="mono" font-size="16" letter-spacing="3" fill="{t["muted"]}">DESTINATION</text>',
+           f'<text x="800" y="46" class="mono" font-size="16" letter-spacing="3" fill="{t["muted"]}">STATUS</text>']
+    for i, (fl, dest, st) in enumerate(FLIGHTS):
+        y = 92 + i * 36
+        out += [tiles(t, 40, y, fl, 20, t["accent"], i * .2), tiles(t, 220, y, dest, 20, t["ink"], i * .2 + .1),
+                tiles(t, 800, y, st, 20, status_colour(t, st), i * .2 + .2)]
+    return svg(w, h, "".join(out), FLAP, LABEL_DEP, bg(t))
+
+
+def departures_mobile(t):
+    w, h = 600, 600
+    out = [panel(w, h, t),
+           f'<text x="32" y="48" class="mono" font-size="20" letter-spacing="3" fill="{t["muted"]}">DEPARTURES</text>']
+    for i, (fl, dest, st) in enumerate(FLIGHTS):
+        y = 100 + i * 72
+        out += [tiles(t, 32, y, fl, 22, t["accent"], i * .2),
+                tiles(t, 600 - 32 - len(st) * (22 * 1.1 + 2), y, st, 22, status_colour(t, st), i * .2 + .1),
+                tiles(t, 32, y + 34, dest, 22, t["ink"], i * .2 + .2)]
+    return svg(w, h, "".join(out), FLAP, LABEL_DEP, bg(t))
+
+
+if __name__ == "__main__":
+    write_pair("radar", radar)
+    write_pair("radar-mobile", radar_mobile)
+    write_pair("race", race)
+    write_pair("harbour", harbour)
+    write_pair("departures", departures)
+    write_pair("departures-mobile", departures_mobile)
