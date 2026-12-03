@@ -8,11 +8,11 @@ from theme import OUT, prism, svg, write_pair
 # (title, org, dates, summary, current)
 ROLES = [
     ("Digital Systems & AI Coordinator", "Ramwall Group", "Aug 2026 – present",
-     "AI workflows and automation across M365, accounting and CRM tools", True),
-    ("AI & Full-Stack Software Engineering Intern", "eccuity", "Jun 2026 – present",
-     "React, TypeScript, GraphQL and Node on a live fintech platform", True),
+     "AI tools, automated reporting, CRM, booking system and websites", True),
+    ("Test Automation & Full-Stack Software Engineering Intern", "eccuity", "Jun 2026 – present",
+     "Playwright e2e suite and features on a live fintech platform", True),
     ("AI Systems Technical Lead & Platform Architect", "INZBC industry capstone", "Jul 2026 – present",
-     "Tech lead: 133 merged PRs, CI/CD, Docker, PII redaction", True),
+     "Tech lead: 209 merged PRs, CI/CD, audited AI agent, go-live", True),
     ("Full-Stack Software Engineering Intern", "AI Detectors Limited", "May – Oct 2026",
      "Interview IQ and AutoMark: Spring Boot, Next.js, AWS, Terraform", False),
 ]
