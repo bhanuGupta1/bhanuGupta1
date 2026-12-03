@@ -285,51 +285,51 @@ Polite, but the injection still reaches every other tool that reads the file. **
 solid contributions
 facet normal 0.000 0.000 1.000
 outer loop
-vertex -2 -2 0.6
-vertex 156 -2 0.6
-vertex 156 10 0.6
+vertex -3 -3 0.6
+vertex 53 -3 0.6
+vertex 53 25 0.6
 endloop
 endfacet
 facet normal 0.000 0.000 1.000
 outer loop
-vertex -2 -2 0.6
-vertex 156 10 0.6
-vertex -2 10 0.6
+vertex -3 -3 0.6
+vertex 53 25 0.6
+vertex -3 25 0.6
 endloop
 endfacet
 facet normal 0.000 -1.000 0.000
 outer loop
-vertex -2 -2 0
-vertex 156 -2 0
-vertex 156 -2 0.6
+vertex -3 -3 0
+vertex 53 -3 0
+vertex 53 -3 0.6
 endloop
 endfacet
 facet normal 0.000 -1.000 0.000
 outer loop
-vertex -2 -2 0
-vertex 156 -2 0.6
-vertex -2 -2 0.6
+vertex -3 -3 0
+vertex 53 -3 0.6
+vertex -3 -3 0.6
 endloop
 endfacet
 facet normal 1.000 0.000 0.000
 outer loop
-vertex 156 -2 0
-vertex 156 10 0
-vertex 156 10 0.6
+vertex 53 -3 0
+vertex 53 25 0
+vertex 53 25 0.6
 endloop
 endfacet
 facet normal 1.000 0.000 0.000
 outer loop
-vertex 156 -2 0
-vertex 156 10 0.6
-vertex 156 -2 0.6
+vertex 53 -3 0
+vertex 53 25 0.6
+vertex 53 -3 0.6
 endloop
 endfacet
 facet normal 0.000 1.000 0.000
 outer loop
-vertex 156 10 0
-vertex -2 10 0
-vertex -2 10 0.6
+vertex 53 25 0
+vertex -3 25 0
+vertex -3 25 0.6
 endloop
 endfacet
 facet normal 0.000 1.000 0.000
