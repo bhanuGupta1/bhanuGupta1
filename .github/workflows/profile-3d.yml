@@ -33,6 +33,15 @@ jobs:
           python assets/terminal.py
           python assets/city.py
           python assets/banner.py
+          python assets/hud.py
+      - run: |
+          pip install --quiet pillow
+          python assets/film.py
+          python assets/stl.py
+      - run: python assets/art.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_USER: ${{ github.repository_owner }}
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
@@ -42,5 +51,5 @@ jobs:
       - run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add profile-3d-contrib assets dist
+          git add profile-3d-contrib assets dist README.md
           if git commit -m "update generated profile assets"; then git push; fi
