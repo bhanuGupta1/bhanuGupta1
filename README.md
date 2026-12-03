@@ -782,44 +782,44 @@ endloop
 endfacet
 facet normal 0.000 0.000 1.000
 outer loop
-vertex 33 2 12.0401
-vertex 35.4 8 12.0401
-vertex 33 8 12.0401
+vertex 44 0 14.8001
+vertex 47.2 4.6 14.8001
+vertex 44 4.6 14.8001
 endloop
 endfacet
 facet normal 0.000 -1.000 0.000
 outer loop
-vertex 33 2 0
-vertex 35.4 2 0
-vertex 35.4 2 12.0401
+vertex 44 0 0
+vertex 47.2 0 0
+vertex 47.2 0 14.8001
 endloop
 endfacet
 facet normal 0.000 -1.000 0.000
 outer loop
-vertex 33 2 0
-vertex 35.4 2 12.0401
-vertex 33 2 12.0401
+vertex 44 0 0
+vertex 47.2 0 14.8001
+vertex 44 0 14.8001
 endloop
 endfacet
 facet normal 1.000 0.000 0.000
 outer loop
-vertex 35.4 2 0
-vertex 35.4 8 0
-vertex 35.4 8 12.0401
+vertex 47.2 0 0
+vertex 47.2 4.6 0
+vertex 47.2 4.6 14.8001
 endloop
 endfacet
 facet normal 1.000 0.000 0.000
 outer loop
-vertex 35.4 2 0
-vertex 35.4 8 12.0401
-vertex 35.4 2 12.0401
+vertex 47.2 0 0
+vertex 47.2 4.6 14.8001
+vertex 47.2 0 14.8001
 endloop
 endfacet
 facet normal 0.000 1.000 0.000
 outer loop
-vertex 35.4 8 0
-vertex 33 8 0
-vertex 33 8 12.0401
+vertex 47.2 4.6 0
+vertex 44 4.6 0
+vertex 44 4.6 14.8001
 endloop
 endfacet
 facet normal 0.000 1.000 -0.000
