@@ -3664,7 +3664,7 @@ endsolid contributions
 </details>
 
 <details>
-<summary><b>▸ Map: where the work happens in Auckland</b></summary>
+<summary><b>Map: where the work happens in Auckland</b></summary>
 
 ```geojson
 {
