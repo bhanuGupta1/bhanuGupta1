@@ -1345,6 +1345,95 @@ outer loop
 vertex 75 2 11.0306
 vertex 77.4 8 11.0306
 vertex 75 8 11.0306
+endloop
+endfacet
+facet normal 0.000 -1.000 0.000
+outer loop
+vertex 75 2 0
+vertex 77.4 2 0
+vertex 77.4 2 11.0306
+endloop
+endfacet
+facet normal 0.000 -1.000 0.000
+outer loop
+vertex 75 2 0
+vertex 77.4 2 11.0306
+vertex 75 2 11.0306
+endloop
+endfacet
+facet normal 1.000 0.000 0.000
+outer loop
+vertex 77.4 2 0
+vertex 77.4 8 0
+vertex 77.4 8 11.0306
+endloop
+endfacet
+facet normal 1.000 0.000 0.000
+outer loop
+vertex 77.4 2 0
+vertex 77.4 8 11.0306
+vertex 77.4 2 11.0306
+endloop
+endfacet
+facet normal 0.000 1.000 0.000
+outer loop
+vertex 77.4 8 0
+vertex 75 8 0
+vertex 75 8 11.0306
+endloop
+endfacet
+facet normal 0.000 1.000 -0.000
+outer loop
+vertex 77.4 8 0
+vertex 75 8 11.0306
+vertex 77.4 8 11.0306
+endloop
+endfacet
+facet normal -1.000 0.000 0.000
+outer loop
+vertex 75 8 0
+vertex 75 2 0
+vertex 75 2 11.0306
+endloop
+endfacet
+facet normal -1.000 0.000 0.000
+outer loop
+vertex 75 8 0
+vertex 75 2 11.0306
+vertex 75 8 11.0306
+endloop
+endfacet
+facet normal 0.000 0.000 1.000
+outer loop
+vertex 78 2 7.21804
+vertex 80.4 2 7.21804
+vertex 80.4 8 7.21804
+endloop
+endfacet
+facet normal 0.000 0.000 1.000
+outer loop
+vertex 78 2 7.21804
+vertex 80.4 8 7.21804
+vertex 78 8 7.21804
+endloop
+endfacet
+facet normal 0.000 -1.000 0.000
+outer loop
+vertex 78 2 0
+vertex 80.4 2 0
+vertex 80.4 2 7.21804
+endloop
+endfacet
+facet normal 0.000 -1.000 0.000
+outer loop
+vertex 78 2 0
+vertex 80.4 2 7.21804
+vertex 78 2 7.21804
+endloop
+endfacet
+facet normal 1.000 0.000 0.000
+outer loop
+vertex 80.4 2 0
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/dark.svg">
   <img alt="3D chart of GitHub contributions over the last year" src="profile-3d-contrib/light.svg" width="100%">
