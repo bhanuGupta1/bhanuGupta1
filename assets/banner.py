@@ -94,38 +94,52 @@ def defs(w, h, t, fade):
   <linearGradient id="fadeg" x1="{fade["x1"]}" y1="{fade["y1"]}" x2="{fade["x2"]}" y2="{fade["y2"]}"><stop offset=".38" stop-color="#fff" stop-opacity="0"/><stop offset=".62" stop-color="#fff"/></linearGradient>
   <mask id="fade"><rect width="{w}" height="{h}" fill="url(#fadeg)"/></mask>
   <filter id="lift" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#000" flood-opacity=".35"/></filter>
-  <clipPath id="card"><rect width="{W}" height="{H}" rx="16"/></clipPath>
-</defs>
-<style>
-  .sans {{ font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }}
-  .serif {{ font-family: Georgia, "Times New Roman", serif; }}
-  .mono {{ font-family: ui-monospace, SFMono-Regular, Consolas, Menlo, monospace; }}
-  .hero {{ animation: float 7s ease-in-out infinite; }}
-  .pulse {{ animation: pulse 3.5s ease-in-out infinite; }}
-  @keyframes float {{ 0%,100% {{ transform: translateY(0); }} 50% {{ transform: translateY(-7px); }} }}
-  @keyframes pulse {{ 0%,100% {{ stroke-opacity: .25; }} 50% {{ stroke-opacity: .7; }} }}
-  @media (prefers-reduced-motion: reduce) {{ .hero, .pulse {{ animation: none; }} }}
-</style>
-<g clip-path="url(#card)">
-  <rect width="{W}" height="{H}" fill="url(#bg)"/>
-  <rect width="{W}" height="{H}" fill="url(#glow)"/>
-  {grid(t)}
-  <g class="pulse" stroke="{t["edge"]}" stroke-width="1.2" stroke-dasharray="3 5" fill="none">{links}</g>
-  <g filter="url(#lift)">
-{scene}
-  </g>
-  <g class="sans">
-    <circle cx="66" cy="78" r="3.5" fill="{t["accent"]}"/>
-    <text x="80" y="83" class="mono" font-size="13" letter-spacing="2.2" fill="{t["muted"]}">AUCKLAND, NZ  ·  BIT GRADUATE, DEC 2026</text>
+  <filter id="spark" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="card"><rect width="{w}" height="{h}" rx="16"/></clipPath>'''
+
+
+def frame(w, h, t, inner):
+    return (f'<g clip-path="url(#card)"><rect width="{w}" height="{h}" fill="url(#bg)"/>'
+            f'<rect width="{w}" height="{h}" fill="url(#glow)"/>{inner}</g>'
+            f'<rect x=".5" y=".5" width="{w - 1}" height="{h - 1}" rx="16" fill="none" stroke="{t["edge"]}" stroke-opacity=".22"/>')
+
+
+LABEL = "Bhanu Gupta, AI and full-stack engineer who ships tested software, Auckland"
+
+
+def desktop(t):
+    L, live = DESKTOP, readout()
+    w, h = L["w"], L["h"]
+    text = f'''<g class="sans">
+    <circle cx="66" cy="78" r="3.5" fill="{t["accent"]}" class="ping"/><circle cx="66" cy="78" r="3.5" fill="{t["accent"]}"/>
+    <text x="80" y="83" class="mono" font-size="14" letter-spacing="2.2" fill="{t["muted"]}">AUCKLAND, NZ  ·  BIT GRADUATE, DEC 2026</text>
     <text x="62" y="150" font-size="60" font-weight="700" letter-spacing="-1.5" fill="{t["ink"]}">Bhanu Gupta</text>
     <text x="64" y="196" font-size="25" fill="{t["sub"]}">AI &amp; full-stack engineer who ships <tspan class="serif" font-style="italic" fill="{t["accent"]}">tested</tspan> software.</text>
-    <text x="64" y="250" class="mono" font-size="13" letter-spacing="1.2" fill="{t["muted"]}">TEST AUTOMATION  ·  APPLIED AI  ·  LLM SECURITY  ·  CLOUD</text>
-  </g>
-</g>
-</svg>
-'''
-    (OUT / f"banner-{name}.svg").write_text(svg, encoding="utf-8")
+    <text x="64" y="250" class="mono" font-size="14" letter-spacing="1.2" fill="{t["muted"]}">TEST AUTOMATION  ·  APPLIED AI  ·  LLM SECURITY  ·  CLOUD</text>
+    <text x="64" y="292" class="mono" font-size="12" letter-spacing="1.6" fill="{t["accent"]}">{live}</text>
+  </g>'''
+    fade = dict(cx="78%", cy="58%", x1=0, y1=0, x2=1, y2=0)
+    inner = grid(h, t) + scene(L, t) + text
+    return svg(w, h, frame(w, h, t, inner), STYLE, LABEL, defs(w, h, t, fade))
 
 
-for name, theme in THEMES.items():
-    banner(name, theme)
+def mobile(t):
+    L, live = MOBILE, readout()
+    w, h = L["w"], L["h"]
+    text = f'''<g class="sans">
+    <circle cx="44" cy="62" r="5" fill="{t["accent"]}" class="ping"/><circle cx="44" cy="62" r="5" fill="{t["accent"]}"/>
+    <text x="62" y="69" class="mono" font-size="20" letter-spacing="2" fill="{t["muted"]}">AUCKLAND, NZ · DEC 2026</text>
+    <text x="38" y="146" font-size="72" font-weight="700" letter-spacing="-2" fill="{t["ink"]}">Bhanu Gupta</text>
+    <text x="40" y="196" font-size="30" fill="{t["sub"]}">AI &amp; full-stack engineer who</text>
+    <text x="40" y="236" font-size="30" fill="{t["sub"]}">ships <tspan class="serif" font-style="italic" fill="{t["accent"]}">tested</tspan> software.</text>
+    <text x="40" y="282" class="mono" font-size="17" letter-spacing="1" fill="{t["accent"]}">{live}</text>
+  </g>'''
+    fade = dict(cx="50%", cy="80%", x1=0, y1=0, x2=0, y2=1)
+    inner = grid(h, t) + scene(L, t) + text
+    return svg(w, h, frame(w, h, t, inner), STYLE, LABEL, defs(w, h, t, fade))
+
+
+if __name__ == "__main__":
+    for mode, t in THEMES.items():
+        (OUT / f"banner-{mode}.svg").write_text(desktop(t), encoding="utf-8")
+        (OUT / f"banner-mobile-{mode}.svg").write_text(mobile(t), encoding="utf-8")
