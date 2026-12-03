@@ -13,7 +13,7 @@
 <polygon points="15.5,43.6 9.0,38.0 9.0,29.0 15.5,34.6" fill="#0e7490" stroke="#0891b2" stroke-opacity=".55" stroke-width="1"/>
 <polygon points="35.0,29.0 28.5,34.6 15.5,34.6 9.0,29.0 15.5,23.4 28.5,23.4" fill="#0891b2" stroke="#0891b2" stroke-width="1.2"/>
 </g>
-<text x="48" y="40" class="mono" font-size="18" font-weight="700" letter-spacing="1.5" fill="#0369a1">04 //</text>
+<text x="48" y="40" class="mono" font-size="18" font-weight="700" letter-spacing="1.5" fill="#0369a1">05 //</text>
 <text x="120" y="41" class="sans" font-size="34" font-weight="700" letter-spacing="-.3" fill="#0f172a">TECH STACK</text>
 <polygon points="379,28 1190,30 1190,31 379,34" fill="url(#taper)"/>
 </svg>
