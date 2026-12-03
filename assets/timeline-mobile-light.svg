@@ -21,20 +21,20 @@
 <text x="84" y="70" class="sans" font-size="24" font-weight="700" fill="#0f172a">Digital Systems &amp; AI Coordinator</text>
 <text x="84" y="104" class="mono" font-size="22" font-weight="400" fill="#475569">Ramwall Group</text>
 <text x="84" y="136" class="mono" font-size="22" font-weight="400" fill="#475569">Aug 2026 – present</text>
-<text x="84" y="168" class="sans" font-size="22" font-weight="400" fill="#334155">AI workflows and automation across</text>
-<text x="84" y="200" class="sans" font-size="22" font-weight="400" fill="#334155">M365, accounting and CRM tools</text>
+<text x="84" y="168" class="sans" font-size="22" font-weight="400" fill="#334155">AI tools, automated reporting, CRM,</text>
+<text x="84" y="200" class="sans" font-size="22" font-weight="400" fill="#334155">booking system and websites</text>
 <g>
 <polygon points="62.0,274.0 53.0,281.8 53.0,271.8 62.0,264.0" fill="#155e75" stroke="#0891b2" stroke-opacity=".55" stroke-width="1"/>
 <polygon points="53.0,281.8 35.0,281.8 35.0,271.8 53.0,271.8" fill="#0e7490" stroke="#0891b2" stroke-opacity=".55" stroke-width="1"/>
 <polygon points="35.0,281.8 26.0,274.0 26.0,264.0 35.0,271.8" fill="#0e7490" stroke="#0891b2" stroke-opacity=".55" stroke-width="1"/>
 <polygon points="62.0,264.0 53.0,271.8 35.0,271.8 26.0,264.0 35.0,256.2 53.0,256.2" fill="#0891b2" stroke="#0891b2" stroke-width="1.2"/>
 </g><circle class="beacon" cx="44" cy="264" r="9" fill="none" stroke="#0369a1" stroke-width="2"/>
-<text x="84" y="266" class="sans" font-size="24" font-weight="700" fill="#0f172a">AI &amp; Full-Stack Software</text>
-<text x="84" y="300" class="sans" font-size="24" font-weight="700" fill="#0f172a">Engineering Intern</text>
+<text x="84" y="266" class="sans" font-size="24" font-weight="700" fill="#0f172a">Test Automation &amp; Full-Stack</text>
+<text x="84" y="300" class="sans" font-size="24" font-weight="700" fill="#0f172a">Software Engineering Intern</text>
 <text x="84" y="334" class="mono" font-size="22" font-weight="400" fill="#475569">eccuity</text>
 <text x="84" y="366" class="mono" font-size="22" font-weight="400" fill="#475569">Jun 2026 – present</text>
-<text x="84" y="398" class="sans" font-size="22" font-weight="400" fill="#334155">React, TypeScript, GraphQL and Node on</text>
-<text x="84" y="430" class="sans" font-size="22" font-weight="400" fill="#334155">a live fintech platform</text>
+<text x="84" y="398" class="sans" font-size="22" font-weight="400" fill="#334155">Playwright e2e suite and features on a</text>
+<text x="84" y="430" class="sans" font-size="22" font-weight="400" fill="#334155">live fintech platform</text>
 <g>
 <polygon points="62.0,504.0 53.0,511.8 53.0,501.8 62.0,494.0" fill="#155e75" stroke="#0891b2" stroke-opacity=".55" stroke-width="1"/>
 <polygon points="53.0,511.8 35.0,511.8 35.0,501.8 53.0,501.8" fill="#0e7490" stroke="#0891b2" stroke-opacity=".55" stroke-width="1"/>
@@ -45,8 +45,8 @@
 <text x="84" y="530" class="sans" font-size="24" font-weight="700" fill="#0f172a">Platform Architect</text>
 <text x="84" y="564" class="mono" font-size="22" font-weight="400" fill="#475569">INZBC industry capstone</text>
 <text x="84" y="596" class="mono" font-size="22" font-weight="400" fill="#475569">Jul 2026 – present</text>
-<text x="84" y="628" class="sans" font-size="22" font-weight="400" fill="#334155">Tech lead: 133 merged PRs, CI/CD,</text>
-<text x="84" y="660" class="sans" font-size="22" font-weight="400" fill="#334155">Docker, PII redaction</text>
+<text x="84" y="628" class="sans" font-size="22" font-weight="400" fill="#334155">Tech lead: 209 merged PRs, CI/CD,</text>
+<text x="84" y="660" class="sans" font-size="22" font-weight="400" fill="#334155">audited AI agent, go-live</text>
 <g>
 <polygon points="62.0,734.0 53.0,741.8 53.0,731.8 62.0,724.0" fill="#c3d2e4" stroke="#0891b2" stroke-opacity=".55" stroke-width="1"/>
 <polygon points="53.0,741.8 35.0,741.8 35.0,731.8 53.0,731.8" fill="#dbe5f1" stroke="#0891b2" stroke-opacity=".55" stroke-width="1"/>
